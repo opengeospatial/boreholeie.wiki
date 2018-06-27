@@ -1,4 +1,6 @@
 ### June 27th Kick-off Teleco
+[Meeting Minutes](https://docs.google.com/document/d/1H2yZiR5owNcDwXB5JLLan9t_lkmAvlpcS1OhEWaa9KU/edit?usp=sharing)
+
 Connexion details
 GeoScience DWG - Borehole IE KickOff 
 Wed, Jun 27, 2018 8:00 AM - 9:00 AM EDT ### June 27th Kick-off Teleco
