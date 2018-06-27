@@ -11,4 +11,4 @@ TBD
 ### Reference Materials
 [Setup for Contribution](https://github.com/opengeospatial/boreholeie/wiki/Contributing-Content-Via-Pull-Request)   
 [Charter-link TBD]  
-[Relevant Materials List](https://github.com/opengeospatial/ELFIE/wiki/Relevant-Materials)
+[Relevant Materials List](https://github.com/opengeospatial/boreholeie/wiki/Relevant-Materials)
