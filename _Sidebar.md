@@ -10,5 +10,5 @@ TBD
 
 ### Reference Materials
 [Setup for Contribution](https://github.com/opengeospatial/boreholeie/wiki/Contributing-Content-Via-Pull-Request)   
-[Charter-link TBD]  
+[Charter-link](https://github.com/opengeospatial/boreholeie/blob/master/Charter/18-039_Borehole_IE_Charter_final.docx)
 [Relevant Materials List](https://github.com/opengeospatial/boreholeie/wiki/Relevant-Materials)
