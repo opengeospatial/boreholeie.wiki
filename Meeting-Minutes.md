@@ -1,4 +1,8 @@
-### June 27th Kick-off Teleco
+### July 25th 13:00-14:00 (Paris Time Zone) Telco
+
+### July 11th 13:00-14:00 (Paris Time Zone) Telco
+
+### June 27th Kick-off Telco
 [Meeting Minutes](https://docs.google.com/document/d/1H2yZiR5owNcDwXB5JLLan9t_lkmAvlpcS1OhEWaa9KU/edit?usp=sharing)
 
 Connexion details
