@@ -33,4 +33,11 @@ Access Code: 812-276-053  Audio PIN will be displayed upon joining the web sessi
 
 ## June 27th Kick-off Telco
 ### Main actions
+- to join the IE
+1. sign the observer agreement : https://portal.opengeospatial.org/index.php?m=public&orderby=default&tab=6
+1. join the github repository : https://github.com/opengeospatial/boreholeie
+1. add itself to the mailing list from OGC portal (https://portal.opengeospatial.org/?m=projects&a=view&project_id=577) or list opengeospatial manager (https://lists.opengeospatial.org/mailman/listinfo/borehole.ie)
+- to intiate IE Use Cases
+
+please contribute here : https://github.com/opengeospatial/boreholeie/wiki/Example-Use-Case-Summaries
 
