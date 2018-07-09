@@ -1,7 +1,35 @@
 This page summarizes the use cases to be demonstrated in the BoreholeIE with a user story
 
-## managing national borehole databank
-national obligation for drillers to declare where, how, ...  they drilled a Borehole
+## Managing national borehole databank 
+national obligation for drillers to declare where, how, ... they drilled a Borehole
+and provide the description of what they observed (log) and associated documents (construction details)
 
-## managing an Observation flow on boreholes 
-from raw drille log to geologist validated ones
+In France every type of Borehole (actually every hole deeper than 10 meters) is to be declared even those used in Oil & Gas (embargo periods can apply)
+- borehole general details
+- drilling details
+- purpose/use
+- raw log
+- ...
+
+## From raw driller log to geologist validated one
+- a log = an observation
+- an observation workflow
+
+## Water well
+- geo-resource (waterbody, aquifer) monitored (quantity, quality) or exploited (water abstraction 
+- sensor system
+- management zone around the well (to protect water resource)
+- pump/aquifer test
+- construction details/equipment
+
+## Geothermal Boreholes
+Geothermal probe deployment to assess subsurface heating storage capacity via Ground Thermal Response Testing (TRT).
+- 'geothermal log'
+- Ground Thermal Response Testing (TRT) details
+- Geo-ressource available (geothermal field)
+
+## Borehole for geotechnical investigation
+- borehole general details
+- drilling details
+- detailed geotechnical tests results
+- details observation acquired down the hole (ex : borehole televiewer)
