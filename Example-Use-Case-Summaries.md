@@ -41,3 +41,6 @@ Geothermal probe deployment to assess subsurface heating storage capacity via Gr
 ## Representation of temporal information about and/or positioned on a borehole (EB)
 - representation of borehole status (active, inactive, in production, etc.) in time
 - representation of changes to borehole (headwork, deepening, etc..)
+
+## Core set of attribute to create a borehole vCard (c)2017 S.Grellet
+- piggy back on ELFIE ?
