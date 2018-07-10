@@ -33,3 +33,11 @@ Geothermal probe deployment to assess subsurface heating storage capacity via Gr
 - drilling details
 - detailed geotechnical tests results
 - details observation acquired down the hole (ex : borehole televiewer)
+
+## Generic positioning of features on a borehole coordinate system (EB)
+- ability to position features from any domain along a borehole
+- definition of various positioning systems (eg: tropari, absolute, relative, etc.)
+
+## Representation of temporal information about and/or positioned on a borehole (EB)
+- representation of borehole status (active, inactive, in production, etc.) in time
+- representation of changes to borehole (headwork, deepening, etc..)
