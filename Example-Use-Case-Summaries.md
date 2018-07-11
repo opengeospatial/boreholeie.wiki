@@ -44,3 +44,7 @@ Geothermal probe deployment to assess subsurface heating storage capacity via Gr
 
 ## Core set of attribute to create a borehole vCard (c)2017 S.Grellet
 - piggy back on ELFIE ?
+
+## Interoperable submission of petroleum exploration borehole data from companies to government in Australia.
+- similar to France use case for reporting of borehole data
+- currently there is no agreed structure of mandatory well data reporting in Australia. Companies provide pdf Well Completion Reports and many other downhole logs but no standard data format for borehole data is mandated.  
