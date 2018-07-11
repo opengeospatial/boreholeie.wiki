@@ -2,6 +2,7 @@ This page summarizes the use cases to be demonstrated in the BoreholeIE with a u
 
 ## Use Case template
 Context : Generic sentence
+
 Requirement towards the IE : Required information (concept), required IT formalism...
 
 
