@@ -1,10 +1,16 @@
 This page summarizes the use cases to be demonstrated in the BoreholeIE with a user story
 
-## Managing national borehole databank 
-national obligation for drillers to declare where, how, ... they drilled a Borehole
-and provide the description of what they observed (log) and associated documents (construction details)
+## Use Case template
+Context : Generic sentence
+Requirement towards the IE : Required information (concept), required IT formalism...
 
-In France every type of Borehole (actually every hole deeper than 10 meters) is to be declared even those used in Oil & Gas (embargo periods can apply)
+
+## Managing national borehole databank 
+Context : national obligation for drillers to declare where, how, ... they drilled a Borehole
+and provide the description of what they observed (log) and associated documents (construction details)
+In France every type of Borehole (actually every hole deeper than 10 meters) is to be declared even those used in Oil & Gas (embargo periods can apply).
+
+Requirement towards the IE :
 - borehole general details
 - drilling details
 - purpose/use
@@ -12,6 +18,9 @@ In France every type of Borehole (actually every hole deeper than 10 meters) is 
 - ...
 
 ## From raw driller log to geologist validated one
+Context: 
+
+Requirement towards the IE :
 - a log = an observation
 - an observation workflow
 
