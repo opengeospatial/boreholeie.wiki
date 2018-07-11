@@ -26,6 +26,9 @@ Requirement towards the IE :
 - an observation workflow
 
 ## Water well
+Context : National Ground Water Information Network
+
+Requirement towards the IE:
 - geo-resource (waterbody, aquifer) monitored (quantity, quality) or exploited (water abstraction 
 - sensor system
 - management zone around the well (to protect water resource)
@@ -33,12 +36,17 @@ Requirement towards the IE :
 - construction details/equipment
 
 ## Geothermal Boreholes
-Geothermal probe deployment to assess subsurface heating storage capacity via Ground Thermal Response Testing (TRT).
+Context : Geothermal probe deployment to assess subsurface heating storage capacity via Ground Thermal Response Testing (TRT).
+
+Requirement towards the IE :
 - 'geothermal log'
 - Ground Thermal Response Testing (TRT) details
 - Geo-ressource available (geothermal field)
 
 ## Borehole for geotechnical investigation
+Context : 
+
+Requirement towards the IE :
 - borehole general details
 - drilling details
 - detailed geotechnical tests results
@@ -53,7 +61,11 @@ Geothermal probe deployment to assess subsurface heating storage capacity via Gr
 - representation of changes to borehole (headwork, deepening, etc..)
 
 ## Core set of attribute to create a borehole vCard (c)2017 S.Grellet
-- piggy back on ELFIE ?
+Context : enhance discoverability of borehole data through the Web.
+TODO SG : add description of what EPOS did for EU BoreholeIndex
+
+Requirement towards the IE :
+- JSON-LD :representation of Borehole and associated data (piggy back on ELFIE ?)
 
 ## Interoperable online submission of petroleum exploration borehole data from companies to government in Australia.
 - similar to France use case for online reporting of borehole data
