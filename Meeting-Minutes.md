@@ -1,7 +1,8 @@
 ## Permanently open meeting minutes Google doc
-G.doc will be used as a live stream to ease note taking during webconf.
-Main conclusions will be summarized here
-[Meeting Minutes](https://docs.google.com/document/d/1H2yZiR5owNcDwXB5JLLan9t_lkmAvlpcS1OhEWaa9KU/edit?usp=sharing)
+G.doc will be used as a live stream to ease note taking during webconf [using this link](https://docs.google.com/document/d/1H2yZiR5owNcDwXB5JLLan9t_lkmAvlpcS1OhEWaa9KU/edit?usp=sharing).
+
+Main conclusions will be summarized in this wiki
+
 
 ## July 25th 13:00-14:00 (Paris Time Zone) Telco 3
 
