@@ -19,7 +19,7 @@ Requirement towards the IE :
 - ...
 
 ## From raw driller log to geologist validated one
-Context: 
+Context: raw logs provided by drillers to their client, analyzed by geologist specialists of the area to generate 'validated' logs for the same borehole
 
 Requirement towards the IE :
 - a log = an observation
@@ -44,7 +44,7 @@ Requirement towards the IE :
 - Geo-ressource available (geothermal field)
 
 ## Borehole for geotechnical investigation
-Context : 
+Context : boreholes drilled for Geotechnical engineering projects (ex : tunnel, foundations, ...) to aquire knowledge of the subsurface. direct link with Building Information Models (BIM) activities
 
 Requirement towards the IE :
 - borehole general details
@@ -61,11 +61,11 @@ Requirement towards the IE :
 - representation of changes to borehole (headwork, deepening, etc..)
 
 ## Core set of attribute to create a borehole vCard (c)2017 S.Grellet
-Context : enhance discoverability of borehole data through the Web.
-TODO SG : add description of what EPOS did for EU BoreholeIndex
+Context : enhance discoverability of borehole data through the Web. For example, in the context of the EU EPOS research infrastructure, GeoSciML Lite BoreholeView was re-used and extended to provide Borehole summary information in order to facilitate borehole data discovery. This summary information could be considered as a vCard for the Borehole.
+See : https://external.opengeospatial.org/twiki_public/GeoSciMLswg/SouthamptonGsmlSwgSept2017 -> Borehole_SimpleFeature_UML_model_Grellet.pptx
 
 Requirement towards the IE :
-- JSON-LD :representation of Borehole and associated data (piggy back on ELFIE ?)
+- JSON-LD :representation of Borehole vCard and associated data (piggy back on ELFIE ?)
 
 ## Interoperable online submission of petroleum exploration borehole data from companies to government in Australia.
 - similar to France use case for online reporting of borehole data
