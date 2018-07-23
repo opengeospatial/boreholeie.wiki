@@ -64,8 +64,10 @@ Requirement towards the IE :
 Context : enhance discoverability of borehole data through the Web. For example, in the context of the EU EPOS research infrastructure, GeoSciML Lite BoreholeView was re-used and extended to provide Borehole summary information in order to facilitate borehole data discovery. This summary information could be considered as a vCard for the Borehole.
 See : https://external.opengeospatial.org/twiki_public/GeoSciMLswg/SouthamptonGsmlSwgSept2017 -> Borehole_SimpleFeature_UML_model_Grellet.pptx
 
+
 Requirement towards the IE :
-- JSON-LD :representation of Borehole vCard and associated data (piggy back on ELFIE ?)
+- JSON-LD :representation of that Borehole vCard and associated data. Reusing practices summarized in the recent OGC Environmental Linked Feature Interoperability Experiment (ELFIE) would make a lot of sense
+
 
 ## Interoperable online submission of petroleum exploration borehole data from companies to government in Australia.
 - similar to France use case for online reporting of borehole data
