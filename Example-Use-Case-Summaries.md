@@ -60,6 +60,7 @@ Requirement towards the IE :
 ## Representation of temporal information about and/or positioned on a borehole (EB)
 - representation of borehole status (active, inactive, in production, etc.) in time
 - representation of changes to borehole (headwork, deepening, etc..)
+- [Detailed use case]((Use-Case)-Representation-of-temporal-information-about-and-or-positioned-on-a-borehole)
 
 ## Core set of attribute to create a borehole vCard (c)2017 S.Grellet
 Context : enhance discoverability of borehole data through the Web. For example, in the context of the EU EPOS research infrastructure, GeoSciML Lite BoreholeView was re-used and extended to provide Borehole summary information in order to facilitate borehole data discovery. This summary information could be considered as a vCard for the Borehole.
