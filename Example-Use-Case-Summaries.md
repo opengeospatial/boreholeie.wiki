@@ -55,6 +55,7 @@ Requirement towards the IE :
 ## Generic positioning of features on a borehole coordinate system (EB)
 - ability to position features from any domain along a borehole
 - definition of various positioning systems (eg: tropari, absolute, relative, etc.)
+- (Use-Case)-Generic-Positionning-along-a-borehole
 
 ## Representation of temporal information about and/or positioned on a borehole (EB)
 - representation of borehole status (active, inactive, in production, etc.) in time
