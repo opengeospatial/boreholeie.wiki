@@ -5,10 +5,19 @@ This use case describes the need to provide various communities, possibly outsid
 This use case should also explore the various ways to express relative and absolute geometries and how to encode, and convert from one representation to another one.  This might involve proposed API to convert between various representations (OGC Topic 19, Linear Referencing OGC 10-030 , ISO 19148)
 
 
-## Example
+## Examples
 
-Delivering element of, for exemple, CityGML, in a borehole (drilling underground through floors and walls) .  The model should provide a way (or one or more patterns) to wrap CityGML into a borehole form.
+Delivering element of, for exemple, CityGML, in a borehole (drilling underground through floors and walls) .  The model should provide a way (or one or more patterns) to wrap (hosted) CityGML into a borehole form.
 
-## Contrains
+Exposing a mixture of data from GeoSciML and GWML into a single Borehole
 
-* shall not force any modification to CityGML
+Exposing data that is not following OGC standard (non feature model, or maybe even under an encoding not supported by OGC).
+
+
+
+## Requirements
+
+* shall not force any modification to hosted model (ie, CityGML)
+* the borehole positionning should provide enough information for a client application to plot the extent of the features on a 3D map, regardless of the hosted model
+* a data provider shall be able to provide its data using various referencing system and be able to convert from one to the other (so, the positionning system shall provide all the necessary information to do so)
+
