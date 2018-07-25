@@ -3,33 +3,15 @@ G.doc will be used as a live stream to ease note taking during webconf [using th
 
 Main conclusions will be summarized in this wiki
 
+## August 8th 13:00-14:00 (Paris Time Zone) Telco 4
+### connexion details to come
 
 ## July 25th 13:00-14:00 (Paris Time Zone) Telco 3
-### connexion details
-https://www4.gotomeeting.com/join/373983669
-
-Use your microphone and speakers (VoIP) - a headset is recommended. Or, call in using your telephone.
-
-IT: +39 0 230 57 81 80  
-IE: +353 15 360 756  
-NO: +47 21 93 37 37  
-AU: +61 2 9091 7603  
-DK: +45 32 72 03 69  
-AT: +43 7 2081 5337  
-CH: +41 225 4599 60  
-SE: +46 853 527 818  
-NZ: +64 9 913 2226  
-FR: +33 170 950 590  
-US: +1 (312) 757-3119  
-DE: +49 692 5736 7300  
-ES: +34 932 75 1230  
-NL: +31 207 941 375  
-BE: +32 28 93 7002  
-CA: +1 (647) 497-9373  
-FI: +358 923 17 0556  
-GB: +44 20 3713 5011  
-Access Code: 373-983-669  Audio PIN will be displayed upon joining the web session.
-
+### Main discussion topics
+- UseCase review: some added/polished
+- Proposed strategy to move on: 
+1. people identify themselves on UseCase
+1. people identified at UseCase level compare their Use Case Requirements VS EPOS conceptual model and report issues as GitHub Issues
 
 ## July 11th 13:00-14:00 (Paris Time Zone) Telco 2
 Recording available on the BoreholeIE page on the [OGC portal](https://portal.opengeospatial.org/?m=projects&a=view&project_id=577&tab=2)
