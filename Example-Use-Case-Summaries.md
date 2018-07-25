@@ -82,7 +82,8 @@ Sylvain -> Yan : please refine my words on your use case
 Context : extract content from reports (ex : pdf). Apply techniques such as natural language processing to extract knowledge and enrich the corresponding borehole(s?) representation in databases.
 
 Requirement towards the IE :
-- the IT formalism applied should support the use case (ontologies, thesaurus)
+- the IT formalism to describe the Borehole model applied should support the use case (ontologies, thesaurus)
+- /!\ the natural language processing exercise is out of scope for the IE /!\
 
 ## Testing 3D/4D geologic model coherence (3GS)
 Sylvain -> Yan : please refine my words on your use case
