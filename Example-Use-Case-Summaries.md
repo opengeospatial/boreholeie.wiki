@@ -95,6 +95,7 @@ Who : Ollie (GA)
 
 ## Historical/non-structured data extraction
 Who : Yan Liu (3GS)
+
 Sylvain -> Yan : please refine my words on your use case
 Context : extract content from reports (ex : pdf). Apply techniques such as natural language processing to extract knowledge and enrich the corresponding borehole(s?) representation in databases.
 
@@ -104,6 +105,7 @@ Requirement towards the IE :
 
 ## Testing 3D/4D geologic model coherence
 Who : Yan Liu (3GS)
+
 Sylvain -> Yan : please refine my words on your use case
 Context : A new log is generated in a region where a 3D/4D was produced based on pre-existing knowledge of the underground. The new information available should be used to validate/invalidate the model
 
@@ -112,6 +114,7 @@ Requirement towards the IE :
 
 ## Sharing borehole related vocabularies
 Who : Yan Liu (3GS)
+
 Sylvain -> Yan : please refine my words on your use case
 Context : Various systems already have vocabularies describing boreholes and associated data. Vocabulary should be understood either as data structure (ontology, UML model,...) and/or codeLists/nomenclature/...
 
