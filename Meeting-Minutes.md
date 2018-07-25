@@ -5,34 +5,47 @@ Main conclusions will be summarized in this wiki
 
 
 ## July 25th 13:00-14:00 (Paris Time Zone) Telco 3
+### connexion details
+https://www4.gotomeeting.com/join/373983669
+
+Use your microphone and speakers (VoIP) - a headset is recommended. Or, call in using your telephone.
+
+IT: +39 0 230 57 81 80  
+IE: +353 15 360 756  
+NO: +47 21 93 37 37  
+AU: +61 2 9091 7603  
+DK: +45 32 72 03 69  
+AT: +43 7 2081 5337  
+CH: +41 225 4599 60  
+SE: +46 853 527 818  
+NZ: +64 9 913 2226  
+FR: +33 170 950 590  
+US: +1 (312) 757-3119  
+DE: +49 692 5736 7300  
+ES: +34 932 75 1230  
+NL: +31 207 941 375  
+BE: +32 28 93 7002  
+CA: +1 (647) 497-9373  
+FI: +358 923 17 0556  
+GB: +44 20 3713 5011  
+Access Code: 373-983-669  Audio PIN will be displayed upon joining the web session.
+
 
 ## July 11th 13:00-14:00 (Paris Time Zone) Telco 2
-### connexion details
-https://www4.gotomeeting.com/join/812276053
+### Main discussion topics
+- joining the IE
+- IE scope: Identify enough commonalities that could be reused across different models
+- UseCases
+Discussed with an emphasis on the EPOS UML model: [see here](https://github.com/opengeospatial/boreholeie/wiki/Relevant-Materials#epos-eu-research-infrastructure-on-solid-earth-conceptual-and-logical-model-)
 
-2. Use your microphone and speakers (VoIP) - a headset is recommended. Or, call in using your telephone.
+### Main homework
+- to join the IE : see instructions in telco 1 notes
 
-IE: +353 15 360 728   
-DE: +49 692 5736 7317   
-ES: +34 912 71 8491  
-AU: +61 2 9087 3604  
-NL: +31 207 941 377  
-FI: +358 923 17 0568  
-GB: +44 20 3713 5028  
-BE: +32 28 93 7018  
-NZ: +64 9 280 6302  
-CA: +1 (647) 497-9391  
-US: +1 (571) 317-3129  
-AT: +43 7 2081 5427  
-FR: +33 170 950 594  
-NO: +47 21 93 37 51   
-SE: +46 775 757 474  
-IT: +39 0 247 92 13 01  
-CH: +41 225 4599 78  
-DK: +45 32 72 03 82  
-Access Code: 812-276-053  Audio PIN will be displayed upon joining the web session.
+For non-OGC member : there will be a need to sign a non-OGC member observer agreeement (investigation underway).
+- continue populating use cases : https://github.com/opengeospatial/boreholeie/wiki/Example-Use-Case-Summaries
+- add more relevant material : https://github.com/opengeospatial/boreholeie/wiki/Relevant-Materials
 
-## June 27th Kick-off Telco
+## June 27th Kick-off Telco 1
 ### Main actions
 - to join the IE
 1. sign the observer agreement : https://portal.opengeospatial.org/index.php?m=public&orderby=default&tab=6
