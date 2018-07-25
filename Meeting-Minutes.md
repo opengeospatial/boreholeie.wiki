@@ -39,6 +39,7 @@ Access Code: 373-983-669  Audio PIN will be displayed upon joining the web sessi
 Discussed with an emphasis on the EPOS UML model: [see here](https://github.com/opengeospatial/boreholeie/wiki/Relevant-Materials#epos-eu-research-infrastructure-on-solid-earth-conceptual-and-logical-model-).
 
 Martin, Eric, Ollie, consider the IE should build on EPOS work
+- item for next telco : EPOS Borehole VCard prsentation
 
 ### Main homework
 - to join the IE : see instructions in telco 1 notes
