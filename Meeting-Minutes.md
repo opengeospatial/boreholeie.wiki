@@ -32,6 +32,7 @@ Access Code: 373-983-669  Audio PIN will be displayed upon joining the web sessi
 
 
 ## July 11th 13:00-14:00 (Paris Time Zone) Telco 2
+Recording available on the BoreholeIE page on the [OGC portal](https://portal.opengeospatial.org/?m=projects&a=view&project_id=577&tab=2)
 ### Main discussion topics
 - joining the IE
 - IE scope: Identify enough commonalities that could be reused across different models
