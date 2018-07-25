@@ -1,12 +1,14 @@
 This page summarizes the use cases to be demonstrated in the BoreholeIE with a user story
 
 ## Use Case template (please copy/paste/refine this below)
+Who : Sylvain (BRGM)
 Context : Generic sentence
 
 Requirement towards the IE : Required information (concept), required IT formalism...
 
 
 ## Managing national borehole databank 
+Who : Sylvain (BRGM)
 Context : national obligation for drillers to declare where, how, ... they drilled a Borehole
 and provide the description of what they observed (log) and associated documents (construction details)
 In France every type of Borehole (actually every hole deeper than 10 meters) is to be declared even those used in Oil & Gas (embargo periods can apply).
@@ -19,6 +21,7 @@ Requirement towards the IE :
 - ...
 
 ## From raw driller log to geologist validated one
+Who : Sylvain (BRGM)
 Context: raw logs provided by drillers to their client, analyzed by geologist specialists of the area to generate 'validated' logs for the same borehole
 
 Requirement towards the IE :
@@ -26,6 +29,8 @@ Requirement towards the IE :
 - an observation workflow
 
 ## Water well
+Who : Sylvain (BRGM)
+
 Context : National Ground Water Information Network
 
 Requirement towards the IE:
@@ -36,6 +41,8 @@ Requirement towards the IE:
 - construction details/equipment
 
 ## Geothermal Boreholes
+Who : Sylvain (BRGM)
+
 Context : Geothermal probe deployment to assess subsurface heating storage capacity via Ground Thermal Response Testing (TRT).
 
 Requirement towards the IE :
@@ -44,6 +51,8 @@ Requirement towards the IE :
 - Geo-ressource available (geothermal field)
 
 ## Borehole for geotechnical investigation
+Who : Sylvain (BRGM)
+
 Context : boreholes drilled for Geotechnical engineering projects (ex : tunnel, foundations, ...) to aquire knowledge of the subsurface. direct link with Building Information Models (BIM) activities
 
 Requirement towards the IE :
@@ -52,17 +61,22 @@ Requirement towards the IE :
 - detailed geotechnical tests results
 - details observation acquired down the hole (ex : borehole televiewer)
 
-## Generic positioning of features on a borehole coordinate system (EB)
+## Generic positioning of features on a borehole coordinate system
+Who : Eric (NR-CAN)
+
 - ability to position features from any domain along a borehole
 - definition of various positioning systems (eg: tropari, absolute, relative, etc.)
 - [Detailed Use case]((Use-Case)-Generic-Positionning-along-a-borehole)
 
-## Representation of temporal information about and/or positioned on a borehole (EB)
+## Representation of temporal information about and/or positioned on a borehole
+Who : Eric (NR-CAN)
+
 - representation of borehole status (active, inactive, in production, etc.) in time
 - representation of changes to borehole (headwork, deepening, etc..)
 - [Detailed use case]((Use-Case)-Representation-of-temporal-information-about-and-or-positioned-on-a-borehole)
 
 ## Core set of attribute to create a borehole vCard (c)2017 S.Grellet
+Who : Eric (NR-CAN), Sylvain (BRGM)
 Context : enhance discoverability of borehole data through the Web. For example, in the context of the EU EPOS research infrastructure, GeoSciML Lite BoreholeView was re-used and extended to provide Borehole summary information in order to facilitate borehole data discovery. This summary information could be considered as a vCard for the Borehole.
 See : https://external.opengeospatial.org/twiki_public/GeoSciMLswg/SouthamptonGsmlSwgSept2017 -> Borehole_SimpleFeature_UML_model_Grellet.pptx
 
@@ -72,12 +86,15 @@ Requirement towards the IE :
 
 
 ## Interoperable online submission of petroleum exploration borehole data from companies to government in Australia.
+Who : Ollie (GA)
 - similar to France use case for online reporting of borehole data
 - currently there is no agreed data transfer format of well header data reporting in Australia other than providing a DOCX or PDF.
 
 ## Delivery of petroleum well header data from Australian National Offshore Petroleum Information System (www.ga.gov.au/nopims)
+Who : Ollie (GA)
 
-## Historical/non-structured data extraction (3GS)
+## Historical/non-structured data extraction
+Who : Yan Liu (3GS)
 Sylvain -> Yan : please refine my words on your use case
 Context : extract content from reports (ex : pdf). Apply techniques such as natural language processing to extract knowledge and enrich the corresponding borehole(s?) representation in databases.
 
@@ -85,14 +102,16 @@ Requirement towards the IE :
 - the IT formalism to describe the Borehole model applied should support the use case (ontologies, thesaurus)
 - /!\ the natural language processing exercise is out of scope for the IE /!\
 
-## Testing 3D/4D geologic model coherence (3GS)
+## Testing 3D/4D geologic model coherence
+Who : Yan Liu (3GS)
 Sylvain -> Yan : please refine my words on your use case
 Context : A new log is generated in a region where a 3D/4D was produced based on pre-existing knowledge of the underground. The new information available should be used to validate/invalidate the model
 
 Requirement towards the IE :
 - how borehole log(s) are linked to 3D/4D underground descriptions
 
-## Sharing borehole related vocabularies (3GS)
+## Sharing borehole related vocabularies
+Who : Yan Liu (3GS)
 Sylvain -> Yan : please refine my words on your use case
 Context : Various systems already have vocabularies describing boreholes and associated data. Vocabulary should be understood either as data structure (ontology, UML model,...) and/or codeLists/nomenclature/...
 
