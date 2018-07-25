@@ -13,6 +13,11 @@ Main conclusions will be summarized in this wiki
 1. people identify themselves on UseCase
 1. people identified at UseCase level compare their Use Case Requirements VS EPOS conceptual model and report issues as GitHub Issues
 
+### Main homeworks
+- UseCase people start comparing UC Req. VS EPOS conceptual model. and report issues to Borehole IE github
+- EB : add the ‘Scaffolding/skeleton of a Borehole’ Use Case to the wiki
+
+
 ## July 11th 13:00-14:00 (Paris Time Zone) Telco 2
 Recording available on the BoreholeIE page on the [OGC portal](https://portal.opengeospatial.org/?m=projects&a=view&project_id=577&tab=2)
 ### Main discussion topics
@@ -24,7 +29,7 @@ Discussed with an emphasis on the EPOS UML model: [see here](https://github.com/
 Martin, Eric, Ollie, consider the IE should build on EPOS work
 - item for next telco : EPOS Borehole VCard prsentation
 
-### Main homework
+### Main homeworks
 - to join the IE : see instructions in telco 1 notes
 
 For non-OGC member : there will be a need to sign a non-OGC member observer agreeement (investigation underway).
