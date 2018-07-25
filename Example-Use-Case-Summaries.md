@@ -2,6 +2,7 @@ This page summarizes the use cases to be demonstrated in the BoreholeIE with a u
 
 ## Use Case template (please copy/paste/refine this below)
 Who : Sylvain (BRGM)
+
 Context : Generic sentence
 
 Requirement towards the IE : Required information (concept), required IT formalism...
@@ -9,6 +10,7 @@ Requirement towards the IE : Required information (concept), required IT formali
 
 ## Managing national borehole databank 
 Who : Sylvain (BRGM)
+
 Context : national obligation for drillers to declare where, how, ... they drilled a Borehole
 and provide the description of what they observed (log) and associated documents (construction details)
 In France every type of Borehole (actually every hole deeper than 10 meters) is to be declared even those used in Oil & Gas (embargo periods can apply).
@@ -22,6 +24,7 @@ Requirement towards the IE :
 
 ## From raw driller log to geologist validated one
 Who : Sylvain (BRGM)
+
 Context: raw logs provided by drillers to their client, analyzed by geologist specialists of the area to generate 'validated' logs for the same borehole
 
 Requirement towards the IE :
@@ -77,6 +80,7 @@ Who : Eric (NR-CAN)
 
 ## Core set of attribute to create a borehole vCard (c)2017 S.Grellet
 Who : Eric (NR-CAN), Sylvain (BRGM)
+
 Context : enhance discoverability of borehole data through the Web. For example, in the context of the EU EPOS research infrastructure, GeoSciML Lite BoreholeView was re-used and extended to provide Borehole summary information in order to facilitate borehole data discovery. This summary information could be considered as a vCard for the Borehole.
 See : https://external.opengeospatial.org/twiki_public/GeoSciMLswg/SouthamptonGsmlSwgSept2017 -> Borehole_SimpleFeature_UML_model_Grellet.pptx
 
