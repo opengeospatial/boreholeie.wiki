@@ -1,6 +1,6 @@
 This page summarizes the use cases to be demonstrated in the BoreholeIE with a user story
 
-## Use Case template
+## Use Case template (please copy/paste/refine this below)
 Context : Generic sentence
 
 Requirement towards the IE : Required information (concept), required IT formalism...
@@ -76,3 +76,24 @@ Requirement towards the IE :
 - currently there is no agreed data transfer format of well header data reporting in Australia other than providing a DOCX or PDF.
 
 ## Delivery of petroleum well header data from Australian National Offshore Petroleum Information System (www.ga.gov.au/nopims)
+
+## Historical/non-structured data extraction (3GS)
+Sylvain -> Yan : please refine my words on your use case
+Context : extract content from reports (ex : pdf). Apply techniques such as natural language processing to extract knowledge and enrich the corresponding borehole(s?) representation in databases.
+
+Requirement towards the IE :
+- the IT formalism applied should support the use case (ontologies, thesaurus)
+
+## Testing 3D/4D geologic model coherence (3GS)
+Sylvain -> Yan : please refine my words on your use case
+Context : A new log is generated in a region where a 3D/4D was produced based on pre-existing knowledge of the underground. The new information available should be used to validate/invalidate the model
+
+Requirement towards the IE :
+- how borehole log(s) are linked to 3D/4D underground descriptions
+
+## Sharing borehole related vocabularies (3GS)
+Sylvain -> Yan : please refine my words on your use case
+Context : Various systems already have vocabularies describing boreholes and associated data. Vocabulary should be understood either as data structure (ontology, UML model,...) and/or codeLists/nomenclature/...
+
+Requirement towards the IE :
+- the IT formalism applied should support the use case (ontologies, thesaurus) in order to properly map the semantic umbrella produced by the IE to pre-existing vocabularies (provided those are exposed accordingly...)
