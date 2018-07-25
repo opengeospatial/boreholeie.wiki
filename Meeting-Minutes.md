@@ -36,7 +36,8 @@ Access Code: 373-983-669  Audio PIN will be displayed upon joining the web sessi
 - joining the IE
 - IE scope: Identify enough commonalities that could be reused across different models
 - UseCases
-Discussed with an emphasis on the EPOS UML model: [see here](https://github.com/opengeospatial/boreholeie/wiki/Relevant-Materials#epos-eu-research-infrastructure-on-solid-earth-conceptual-and-logical-model-)
+Discussed with an emphasis on the EPOS UML model: [see here](https://github.com/opengeospatial/boreholeie/wiki/Relevant-Materials#epos-eu-research-infrastructure-on-solid-earth-conceptual-and-logical-model-).
+Martin, Eric, Ollie, consider the IE should build on EPOS work
 
 ### Main homework
 - to join the IE : see instructions in telco 1 notes
