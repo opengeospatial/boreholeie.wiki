@@ -7,6 +7,7 @@ Main conclusions will be summarized in this wiki
 ### connexion details to come
 
 ## July 25th 13:00-14:00 (Paris Time Zone) Telco 3
+Recording available on the BoreholeIE page on the [OGC portal](https://portal.opengeospatial.org/?m=projects&a=view&project_id=577&tab=2)
 ### Main discussion topics
 - UseCase review: some added/polished
 - Proposed strategy to move on: 
