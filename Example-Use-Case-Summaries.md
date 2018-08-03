@@ -23,7 +23,7 @@ Requirement towards the IE :
 - ...
 
 ## From raw driller log to geologist validated one
-Who : Sylvain (BRGM)
+Who : Sylvain, Mickaël (BRGM)
 
 Context: raw logs provided by drillers to their client, analyzed by geologist specialists of the area to generate 'validated' logs for the same borehole
 
@@ -54,7 +54,7 @@ Requirement towards the IE :
 - Geo-ressource available (geothermal field)
 
 ## Borehole for geotechnical investigation
-Who : Sylvain (BRGM)
+Who : Mickaël, Sylvain (BRGM)
 
 Context : boreholes drilled for Geotechnical engineering projects (ex : tunnel, foundations, ...) to aquire knowledge of the subsurface. direct link with Building Information Models (BIM) activities
 
@@ -65,7 +65,7 @@ Requirement towards the IE :
 - details observation acquired down the hole (ex : borehole televiewer)
 
 ## Generic positioning of features on a borehole coordinate system
-Who : Eric (NR-CAN)
+Who : Eric (NR-CAN), Mickaël (BRGM)
 
 - ability to position features from any domain along a borehole
 - definition of various positioning systems (eg: tropari, absolute, relative, etc.)
