@@ -1,7 +1,7 @@
 This page summarizes the use cases to be demonstrated in the BoreholeIE with a user story
 
 ## Use Case template (please copy/paste/refine this below)
-Who : Sylvain (BRGM)
+Who : name(organization)
 
 Context : Generic sentence
 
