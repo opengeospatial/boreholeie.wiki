@@ -124,3 +124,11 @@ Context : Various systems already have vocabularies describing boreholes and ass
 
 Requirement towards the IE :
 - the IT formalism applied should support the use case (ontologies, thesaurus) in order to properly map the semantic umbrella produced by the IE to pre-existing vocabularies (provided those are exposed accordingly...)
+
+## Spectrally Scanned Boreholes
+Who : Peter Warren (CSIRO)
+
+Context :  Mineral boreholes scanned with spectral reflectance logger. Australian National Virtual Core Library project. http://www.auscope.org/nvcl/
+
+Requirement towards the IE :
+- spectral reflectance logs
