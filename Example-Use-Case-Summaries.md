@@ -103,7 +103,7 @@ Requirement towards the IE :
 - /!\ the natural language processing exercise is out of scope for the IE /!\
 
 ## Testing 3D/4D geologic model coherence
-Who : Yan Liu (3GS)
+Who : Yan Liu (3GS), Josh Lieberman (OGC)
 
 Sylvain -> Yan : please refine my words on your use case
 Context : A new log is generated in a region where a 3D/4D was produced based on pre-existing knowledge of the underground. The new information available should be used to validate/invalidate the model
