@@ -15,7 +15,7 @@ Recording available on the BoreholeIE page on the [OGC portal](https://portal.op
 1. people identified at UseCase level compare their Use Case Requirements VS EPOS conceptual model and report issues as GitHub Issues
 
 ### Main homeworks
-- UseCase people start comparing UC Req. VS EPOS conceptual model. and report issues to Borehole IE github
+- UseCase people start comparing UC Req. VS [EPOS conceptual model](https://github.com/opengeospatial/boreholeie/wiki/Relevant-Materials) and report issues to Borehole IE github
 - EB : add the ‘Scaffolding/skeleton of a Borehole’ Use Case to the wiki
 
 
