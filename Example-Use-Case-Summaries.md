@@ -129,4 +129,4 @@ Scanning the core in the tray.
 Result is a downhole log
 
 Requirement towards the IE :
-- spectral reflectance logs
+- spectral reflectance logs. Quite dense data
