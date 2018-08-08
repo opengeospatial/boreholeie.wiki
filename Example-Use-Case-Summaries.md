@@ -92,10 +92,12 @@ Requirement towards the IE :
 ## Interoperable online submission of petroleum exploration borehole data from companies to government in Australia.
 Who : Ollie (GA)
 - similar to France use case for online reporting of borehole data
-- currently there is no agreed data transfer format of well header data reporting in Australia other than providing a DOCX or PDF.
+- currently there is no agreed data transfer format of well header data reporting in Australia other than providing a DOCX or PDF. Need to look at experimenting with submission in either WITSML or GeoSciML format.
+- completion of this use case would require cooperation from a) the National Offshore Petroleum Titles Administrator (NOPTA), and b) a current petroleum exploration company in Australia. (It might be beyond the resources of this IE.)
 
 ## Delivery of petroleum well header data from Australian National Offshore Petroleum Information System (www.ga.gov.au/nopims)
 Who : Ollie (GA)
+- NOPTA are to construct a web service of their offshore petroleum wells database in 2018-9. Need to investigate delivery of that web service in WITSML/GeoSciML.
 
 ## Historical/non-structured data extraction
 Who : Yan Liu (3GS)
