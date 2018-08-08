@@ -72,7 +72,7 @@ Who : Eric (NR-CAN), Mickaël (BRGM)
 - [Detailed Use case]((Use-Case)-Generic-Positionning-along-a-borehole)
 
 ## Representation of temporal information about and/or positioned on a borehole
-Who : Eric (NR-CAN)
+Who : Eric (NR-CAN), Ollie (GA)
 
 - representation of borehole status (active, inactive, in production, etc.) in time
 - representation of changes to borehole (headwork, deepening, etc..)
