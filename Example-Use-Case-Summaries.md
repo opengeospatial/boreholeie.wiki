@@ -87,6 +87,7 @@ See : https://external.opengeospatial.org/twiki_public/GeoSciMLswg/SouthamptonGs
 
 Requirement towards the IE :
 - JSON-LD :representation of that Borehole vCard and associated data. Reusing practices summarized in the recent OGC Environmental Linked Feature Interoperability Experiment (ELFIE) would make a lot of sense
+- for the JSON-LD context we will need a reference ontology to point to
 
 ## Delivery of petroleum well header data from Australian National Offshore Petroleum Information System (www.ga.gov.au/nopims)
 Who : Ollie (GA), Jean-François (Energistics)
