@@ -54,7 +54,7 @@ Requirement towards the IE :
 - Geo-ressource available (geothermal field)
 
 ## Borehole for geotechnical investigation
-Who : Mickaël, Sylvain (BRGM)
+Who : Mickaël, Sylvain (BRGM), Jean-François (Energistics)
 
 Context : boreholes drilled for Geotechnical engineering projects (ex : tunnel, foundations, ...) to aquire knowledge of the subsurface. direct link with Building Information Models (BIM) activities
 
@@ -89,7 +89,7 @@ Requirement towards the IE :
 - JSON-LD :representation of that Borehole vCard and associated data. Reusing practices summarized in the recent OGC Environmental Linked Feature Interoperability Experiment (ELFIE) would make a lot of sense
 
 ## Delivery of petroleum well header data from Australian National Offshore Petroleum Information System (www.ga.gov.au/nopims)
-Who : Ollie (GA)
+Who : Ollie (GA), Jean-François (Energistics)
 - NOPTA are to construct a web service of their offshore petroleum wells database in 2018-9. Need to investigate delivery of that web service in WITSML/GeoSciML.
 
 ## Historical/non-structured data extraction
