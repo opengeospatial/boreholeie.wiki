@@ -125,5 +125,8 @@ Who : Peter Warren (CSIRO)
 
 Context :  Mineral boreholes scanned with spectral reflectance logger. Australian National Virtual Core Library project. http://www.auscope.org/nvcl/
 
+Scanning the core in the tray.
+Result is a downhole log
+
 Requirement towards the IE :
 - spectral reflectance logs
