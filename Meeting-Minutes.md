@@ -4,31 +4,9 @@ G.doc will be used as a live stream to ease note taking during webconf [using th
 Main conclusions will be summarized in this wiki
 
 ## September 12th 13:00-14:30 (Paris Time Zone) Telco 5
-### 1. Please join my meeting, Wed Sep 12th 7:00 AM EDT.
 
 https://www4.gotomeeting.com/join/772705213
 
-2. Use your microphone and speakers (VoIP) - a headset is recommended. Or, call in using your telephone.
-
-AU: +61 2 8355 1038
-IE: +353 15 360 756
-NO: +47 21 93 37 37
-DE: +49 693 8098 999
-DK: +45 32 72 03 69
-AT: +43 1 2060 92964
-CH: +41 225 4599 60
-SE: +46 853 527 818
-NZ: +64 9 913 2226
-FR: +33 170 950 590
-US: +1 (571) 317-3116
-FI: +358 942 72 0972
-ES: +34 932 75 1230
-NL: +31 202 251 001
-BE: +32 28 93 7002
-CA: +1 (647) 497-9373
-IT: +39 0 291 29 46 27
-GB: +44 20 3713 5011
-Access Code: 772-705-213  Audio PIN will be displayed upon joining the web session.
 
 ## August 8th 13:00-14:00 (Paris Time Zone) Telco 4
 No recording available on the BoreholeIE page on the OGC portal. Forgot to press the button, sorry
