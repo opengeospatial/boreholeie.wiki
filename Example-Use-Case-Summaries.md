@@ -54,7 +54,7 @@ Requirement towards the IE :
 - Geo-ressource available (geothermal field)
 
 ## Borehole for geotechnical investigation
-Who : Mickaël, Sylvain (BRGM), Jean-François (Energistics), Martin Nayembil (BGS) 
+Who : Mickaël (BRGM), Jean-François (Energistics), Martin Nayembil (BGS) 
 
 Context : boreholes drilled for Geotechnical engineering projects (ex : tunnel, foundations, ...) to aquire knowledge of the subsurface. direct link with Building Information Models (BIM) activities
 
