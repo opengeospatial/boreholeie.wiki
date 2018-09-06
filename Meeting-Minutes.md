@@ -4,9 +4,7 @@ G.doc will be used as a live stream to ease note taking during webconf [using th
 Main conclusions will be summarized in this wiki
 
 ## September 11th 13:00-14:30 (Paris Time Zone) Telco 5
-
-https://www4.gotomeeting.com/join/772705213
-
+connexion details will be pasted here
 
 ## August 8th 13:00-14:00 (Paris Time Zone) Telco 4
 No recording available on the BoreholeIE page on the OGC portal. Forgot to press the button, sorry
