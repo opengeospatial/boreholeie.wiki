@@ -9,17 +9,18 @@ Requirement towards the IE : Required information (concept), required IT formali
 
 
 ## 1/ Managing national borehole databank 
-Who : Sylvain (BRGM), Martin Nayembil (BGS) 
+Who : Sylvain (BRGM), Martin Nayembil (BGS), John Sharples (BOM)
 
 Context : national obligation for drillers to declare where, how, ... they drilled a Borehole
 and provide the description of what they observed (log) and associated documents (construction details)
-In France every type of Borehole (actually every hole deeper than 10 meters) is to be declared even those used in Oil & Gas (embargo periods can apply).
+In France every type of Borehole (actually every hole deeper than 10 meters) is to be declared even those used in Oil & Gas (embargo periods can apply). Similarly in Australia, any bore drilled for groundwater must be reported.
 
 Requirement towards the IE :
 - borehole general details
 - drilling details
 - purpose/use
 - raw log
+- site data, i.e. elevations, location, etc
 - ...
 
 ## 2/ From raw driller log to geologist validated one
@@ -32,7 +33,7 @@ Requirement towards the IE :
 - an observation workflow
 
 ## 3/ Water well
-Who : Sylvain (BRGM), Martin Nayembil (BGS) 
+Who : Sylvain (BRGM), Martin Nayembil (BGS), John Sharples (BoM)
 
 Context : National Ground Water Information Network
 
