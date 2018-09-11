@@ -91,9 +91,10 @@ Requirement towards the IE :
 - JSON-LD :representation of that Borehole vCard and associated data. Reusing practices summarized in the recent OGC Environmental Linked Feature Interoperability Experiment (ELFIE) would make a lot of sense
 - for the JSON-LD context we will need a reference ontology to point to
 
-## 9/ Delivery of petroleum well header data from Australian National Offshore Petroleum Information System (www.ga.gov.au/nopims)
+## 9/ Delivery of petroleum well header data and downhole log data from Geoscience Australia and the Australian National Offshore Petroleum Information System (www.ga.gov.au/nopims)
 Who : Ollie (GA), Jean-François (Energistics)
-- NOPTA are to construct a web service of their offshore petroleum wells database in 2018-9. Need to investigate delivery of that web service in WITSML/GeoSciML.
+- Compare NOPIMS and GA data models to EPOS conceptual model to identify issues of any missing elements or modelling differences. Suggest amendmens to EPOS model where required.
+- Develop mappings for NOPTA and GA to construct web services of their borehole data using an agreed model developed in the IE. 
 
 ## 10/ Historical/non-structured data extraction
 Who : Yan Liu (3GS)
