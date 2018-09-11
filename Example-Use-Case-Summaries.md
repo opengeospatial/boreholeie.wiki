@@ -116,13 +116,13 @@ Requirement towards the IE :
 - how borehole log(s) are linked to 3D/4D underground descriptions
 
 ## 12/ Sharing borehole related vocabularies
-Who : Yan Liu (3GS)
+Who : Yan Liu (3GS), Ollie Raymond (GA)
 
 Sylvain -> Yan : please refine my words on your use case
 Context : Various systems already have vocabularies describing boreholes and associated data. Vocabulary should be understood either as data structure (ontology, UML model,...) and/or codeLists/nomenclature/...
 
 Requirement towards the IE :
-- the IT formalism applied should support the use case (ontologies, thesaurus) in order to properly map the semantic umbrella produced by the IE to pre-existing vocabularies (provided those are exposed accordingly...)
+- the IT formalism applied should support the use case (ontologies, thesaurus) in order to properly map the semantic umbrella produced by the IE to pre-existing vocabularies (provided those are exposed accordingly...). For example, expose the list of GeoSciML vocabularies that relate to boreholes.
 
 ## 13/ Analysis on core & result positionning down the hole
 Who : Peter Warren (CSIRO), Mickaël Beaufils (BRGM)
