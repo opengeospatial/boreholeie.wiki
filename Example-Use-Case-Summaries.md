@@ -93,8 +93,8 @@ Requirement towards the IE :
 
 ## 9/ Delivery of petroleum well header data and downhole log data from Geoscience Australia and the Australian National Offshore Petroleum Information System (www.ga.gov.au/nopims)
 Who : Ollie (GA), Jean-François (Energistics)
-- Compare NOPIMS and GA data models to EPOS conceptual model to identify issues of any missing elements or modelling differences. Suggest amendmens to EPOS model where required.
-- Develop mappings for NOPTA and GA to construct web services of their borehole data using an agreed model developed in the IE. 
+- Compare NOPIMS and GA data models to Energistics and EPOS models to identify issues of any missing elements or modelling differences. Suggest amendments to EPOS conceptual model where required.
+- Develop database mappings for NOPTA and GA to construct web services of their borehole data using an agreed model developed in the IE.
 
 ## 10/ Historical/non-structured data extraction
 Who : Yan Liu (3GS)
