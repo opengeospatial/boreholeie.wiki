@@ -103,7 +103,7 @@ Context : extract content from reports (ex : pdf). Apply techniques such as natu
 
 Requirement towards the IE :
 - the IT formalism to describe the Borehole model applied should support the use case (ontologies, thesaurus)
-- /!\ the natural language processing exercise is out of scope for the IE /!\
+- /!\ the natural language processing exercise itself is out of scope for the IE /!\
 
 ## 11/ Testing 3D/4D geologic model coherence
 Who : Yan Liu (3GS), Josh Lieberman (OGC)
