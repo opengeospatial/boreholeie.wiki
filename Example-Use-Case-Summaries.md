@@ -47,11 +47,12 @@ Requirement towards the IE:
 ## 4/ Geothermal Boreholes
 Who : Sylvain (BRGM), Martin Nayembil (BGS) 
 
-Context : Geothermal probe deployment to assess subsurface heating storage capacity via Ground Thermal Response Testing (TRT).
+Context : Geothermal probe deployment to assess subsurface heating storage capacity via Ground Thermal Response Testing (TRT). But also construction details specific to geothermal exploitation (ex : geothermal doublets).
 
-Requirement towards the IE :
+Requirements towards the IE :
 - 'geothermal log'
 - Ground Thermal Response Testing (TRT) details
+- Geothermal doublets : coupled borehole 
 - Geo-ressource available (geothermal field)
 
 ## 5/ Borehole for geotechnical investigation
