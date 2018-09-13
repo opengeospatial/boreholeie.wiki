@@ -67,7 +67,7 @@ Requirement towards the IE :
 - details observation acquired down the hole (ex : borehole televiewer)
 
 ## 6/ Generic positioning of features on a borehole coordinate system
-Who : Eric (NR-CAN), Mickaël (BRGM)
+Who : Eric (NR-CAN), Mickaël (BRGM), Henning Lorenz (UU)
 
 - ability to position features from any domain along a borehole
 - definition of various positioning systems (eg: tropari, absolute, relative, etc.)
@@ -81,7 +81,7 @@ Who : Eric (NR-CAN), Ollie (GA)
 - [Detailed use case]((Use-Case)-Representation-of-temporal-information-about-and-or-positioned-on-a-borehole)
 
 ## 8/ Core set of attribute to create a borehole vCard (c)2017 S.Grellet
-Who : Eric (NR-CAN), Sylvain (BRGM)
+Who : Eric (NR-CAN), Sylvain (BRGM), Henning Lorenz (UU)
 
 Context : enhance discoverability of borehole data through the Web. For example, in the context of the EU EPOS research infrastructure, GeoSciML Lite BoreholeView was re-used and extended to provide Borehole summary information in order to facilitate borehole data discovery. This summary information could be considered as a vCard for the Borehole.
 See : https://external.opengeospatial.org/twiki_public/GeoSciMLswg/SouthamptonGsmlSwgSept2017 -> Borehole_SimpleFeature_UML_model_Grellet.pptx
@@ -125,7 +125,7 @@ Requirement towards the IE :
 - the IT formalism applied should support the use case (ontologies, thesaurus) in order to properly map the semantic umbrella produced by the IE to pre-existing vocabularies (provided those are exposed accordingly...). For example, expose the list of GeoSciML vocabularies that relate to boreholes.
 
 ## 13/ Analysis on core & result positionning down the hole
-Who : Peter Warren (CSIRO), Mickaël Beaufils (BRGM)
+Who : Peter Warren (CSIRO), Mickaël Beaufils (BRGM), Henning Lorenz (UU)
 
 ex Spectrally Scanned Boreholes
 Context :  Mineral boreholes scanned with spectral reflectance logger. Australian National Virtual Core Library project. http://www.auscope.org/nvcl/
@@ -135,3 +135,17 @@ Result is a downhole log
 
 Requirement towards the IE :
 - spectral reflectance logs. Quite dense data
+
+##14/ Near-real time data (uncurated) from drill site for off-site science decision support
+Who: Henning Lorenz (UU)
+
+Context: Decision making support exists in commercial drilling management software and is often focussed on the technical drilling parameters. This use case explores in how far the model (eposb) chosen by the BoreholeIE is suitable for near-real time provision of scientific information from the drill site to the scientific manager (PI, or responsible geologist at ore exploration drillings) in order to provide sufficient information and support for off-site decision making and required control of the latter.
+Basic requirements: A drilling (project) that has basic to advanced on-site documentation (core or cutting description, sampling, preliminary downhole logging data, etc.) that is stored in a data base; basic drilling information is stored in a data base; internet connection at the drill site.
+
+Requirement towards the IE:
+- Define the on-site data base(s) to be tested (example: ICDP's drilling information system (DIS), => need example for e.g. exploration)
+- Mapping of the database to the model chosen by the BoreholeIE (eposb) => see also use cases #6 and #13
+- Check whether relevant ontologies and vocabularies can be integrated in a quick and easy way in the initial data collection (avoid classification and translation of data base content to the model) => see also use case #12
+- Explore how the information can be digested in a proper way by the end user (starting from, e.g. QGIS App-Schema plugin, and discuss potential specific solutions)
+- ? more to be defined
+
