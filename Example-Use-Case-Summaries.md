@@ -117,8 +117,10 @@ Requirement towards the IE :
 
 ## 12/ Sharing borehole related vocabularies
 Who : Yan Liu (3GS), Ollie Raymond (GA)
+
 Rainer -> Yan: "Sharing borehole related vocabularies" is a requirement!
 Sylvain -> Yan : please refine my words on your use case
+
 Context : Various systems already have vocabularies describing boreholes and associated data. Vocabulary should be understood either as data structure (ontology, UML model,...) and/or codeLists/nomenclature/...
 
 Requirement towards the IE :
