@@ -115,6 +115,27 @@ Context : A new log is generated in a region where a 3D/4D was produced based on
 Requirement towards the IE :
 - how borehole log(s) are linked to 3D/4D underground descriptions
 
+
+## 11/ Correlation of Geological Models, Geophysical Investigations and Borehole Logs in Scientific Infrastructures
+Who: Rainer Haener (GFZ)
+
+Context: Establishing a registry that maintains and manages the manifold of terms, concepts and relations between the scientific communities
+
+### User Stories and Stakeholder Requirements
+1.	Supporting scientists in the creation of detailed subsurface models that have been validated on the basis of borehole logs
+Borehole measurements are nearly the only way to verify geological or geophysical models derived from indirect investigation methods, like for example Magnetotellurics. For this reason, it is essential to establish the means that are suitable to exchange borehole information like lithostratigraphical logs within the various communities without the need to implement the processing each time anew.
+2.	Provision of a common and unified subsurface model for the management and planning of exploration wells
+### Use Cases
+1.	Adaption and adjustment of Geological Models regarding depth information of Geological Structures
+2.	Matching of Geological Structures (e.g. horizons) with Seismic Profiles
+3.	Lithological Classification from Borehole Logs (core samples)
+4.	Approximation (e.g. Kriging) of Geological Models (e.g. horizons) based on Borehole Logs
+5.	Neural Network Cluster Analysis of Logs from geographically distributed Boreholes in order to determine and correlate matching sequences
+### Requirements
+1.	The Infrastructure shall provide both, Geological Models and Borehole Logs in a common and standardised encoding
+### Test Cases
+1.	Recognition of Geological Structures (e.g., horizons) from Borehole Logs
+
 ## 12/ Sharing borehole related vocabularies
 Who : Yan Liu (3GS), Ollie Raymond (GA)
 
