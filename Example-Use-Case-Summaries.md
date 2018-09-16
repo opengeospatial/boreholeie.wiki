@@ -118,6 +118,26 @@ Requirement towards the IE :
 ## 12/ Sharing borehole related vocabularies
 Who : Yan Liu (3GS), Ollie Raymond (GA)
 
+## 12/ Utilisation of Semantic Information
+### User Stories and Stakeholder Requirements
+1.	Provision of a knowledge management that supports a scientist in retrieving and processing information from geographically distributed and heterogeneous Borehole Information Systems
+In order to retrieve information from geographically distributed and heterogeneous systems, it is essential to establish common vocabularies that specify the terms, which are needed to identify the desired information across system and domain boundaries. A geologist for example is interested in boreholes that have reached a horizon of a certain age. According information is often encoded via the term “lastHorizon”, which however is not common among all of the various communities within the various drilling domains. Moreover, the information itself like the chrono or lithostratigraphical assignment varies significantly for example across German state boundaries. 
+2.	Harmonisation and Mapping of geological information across system, domain and states boundaries
+### Use Cases
+1.	Calibration and Mapping of geological logs regarding stratigraphic and lithological terms across both, domain and state geological borders in a Scientific Infrastructure
+2.	Harmonisation of Vocabularies
+### Requirements
+1.	Agreed upon Dictionaries and Vocabularies (Code-Lists)
+2.	All Vocabularies shall be available via common and well-known encodings
+3.	The Infrastructure shall provide a Registry for Dictionaries and Vocabularies that can be accessed via standardised services.
+4.	The Infrastructure shall provide a service for the automated transformation and mapping of encodings of Vocabularies used in different states and domains
+5.	If common Vocabularies are not established, Thesauri and Gazetteers have to be provided
+### Test Cases
+1.	Mapping of two artificially created borehole logs using lithological terms from different states or domains and creation of a new Log based on a harmonised vocabulary
+2.	Searching for boreholes, in which the drilled “last horizon” has an age greater than the Tertiary
+3.	Searching for boreholes with a “final depth” greater than 5000m
+
+Rainer -> Yan: "Sharing borehole related vocabularies" is a requirement!
 Sylvain -> Yan : please refine my words on your use case
 Context : Various systems already have vocabularies describing boreholes and associated data. Vocabulary should be understood either as data structure (ontology, UML model,...) and/or codeLists/nomenclature/...
 
