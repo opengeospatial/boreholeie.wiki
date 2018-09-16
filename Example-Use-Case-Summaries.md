@@ -119,7 +119,7 @@ Requirement towards the IE :
 ## 11/ Correlation of Geological Models, Geophysical Investigations and Borehole Logs in Scientific Infrastructures
 Who: Rainer Haener (GFZ)
 
-Context: Establishing a registry that maintains and manages the manifold of terms, concepts and relations between the scientific communities
+Context: Establishing the utilisation of borehole information within geoscientific infrastructures and communities
 
 ### User Stories and Stakeholder Requirements
 1.	Supporting scientists in the creation of detailed subsurface models that have been validated on the basis of borehole logs
