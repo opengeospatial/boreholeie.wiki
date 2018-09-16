@@ -117,6 +117,12 @@ Requirement towards the IE :
 
 ## 12/ Sharing borehole related vocabularies
 Who : Yan Liu (3GS), Ollie Raymond (GA)
+Rainer -> Yan: "Sharing borehole related vocabularies" is a requirement!
+Sylvain -> Yan : please refine my words on your use case
+Context : Various systems already have vocabularies describing boreholes and associated data. Vocabulary should be understood either as data structure (ontology, UML model,...) and/or codeLists/nomenclature/...
+
+Requirement towards the IE :
+- the IT formalism applied should support the use case (ontologies, thesaurus) in order to properly map the semantic umbrella produced by the IE to pre-existing vocabularies (provided those are exposed accordingly...). For example, expose the list of GeoSciML vocabularies that relate to boreholes.
 
 ## 12/ Utilisation of Semantic Information
 ### User Stories and Stakeholder Requirements
@@ -136,13 +142,6 @@ In order to retrieve information from geographically distributed and heterogeneo
 1.	Mapping of two artificially created borehole logs using lithological terms from different states or domains and creation of a new Log based on a harmonised vocabulary
 2.	Searching for boreholes, in which the drilled “last horizon” has an age greater than the Tertiary
 3.	Searching for boreholes with a “final depth” greater than 5000m
-
-Rainer -> Yan: "Sharing borehole related vocabularies" is a requirement!
-Sylvain -> Yan : please refine my words on your use case
-Context : Various systems already have vocabularies describing boreholes and associated data. Vocabulary should be understood either as data structure (ontology, UML model,...) and/or codeLists/nomenclature/...
-
-Requirement towards the IE :
-- the IT formalism applied should support the use case (ontologies, thesaurus) in order to properly map the semantic umbrella produced by the IE to pre-existing vocabularies (provided those are exposed accordingly...). For example, expose the list of GeoSciML vocabularies that relate to boreholes.
 
 ## 13/ Analysis on core & result positionning down the hole
 Who : Peter Warren (CSIRO), Mickaël Beaufils (BRGM), Henning Lorenz (UU)
