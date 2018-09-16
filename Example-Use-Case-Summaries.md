@@ -170,6 +170,7 @@ In order to retrieve information from geographically distributed and heterogeneo
 1.	Mapping of two artificially created borehole logs using lithological terms from different states or domains and creation of a new Log based on a harmonised vocabulary
 2.	Searching for boreholes, in which the drilled “last horizon” has an age greater than the Tertiary
 3.	Searching for boreholes with a “final depth” greater than 5000m
+4.      to be continued
 
 ## 13/ Analysis on core & result positionning down the hole
 Who : Peter Warren (CSIRO), Mickaël Beaufils (BRGM), Henning Lorenz (UU)
@@ -195,4 +196,25 @@ Requirement towards the IE:
 - Check whether relevant ontologies and vocabularies can be integrated in a quick and easy way in the initial data collection (avoid classification and translation of data base content to the model) => see also use case #12
 - Explore how the information can be digested in a proper way by the end user (starting from, e.g. QGIS App-Schema plugin, and discuss potential specific solutions)
 - ? more to be defined
+
+## 15/ Borehole Management
+Who: Rainer Haener (GFZ)
+
+Context: Establishing a system that is capable of managing boreholes () on the basis of information from current and historic drilling campaigns
+
+### User Stories and Stakeholder Requirements
+1.	Proactive management of drill risks
+2.	Planning of borehole locations
+3.	Web-based and real-time support of operators and scientists
+### Use Cases
+1.	Determination of best suited locations on the basis of geological/geophysical models
+2.	Analysis of drill risks on the basis of archives of Borehole Logs and Events
+3.	Early detection and prevention of drilling risks based on neural networks, e.g., Stuck pipes or Kicks 
+### Requirements
+1.	The System shall provide an archive of Borehole Logs and Events from completed drilling campaigns
+2.	The System shall provide Borehole Logs and Events in real time as well as in a common and standardised encoding
+### Test Cases
+1. Determination of a risk in an artificially created Borehole Log, based on a trained Neural Network
+2. to be continued
+
 
