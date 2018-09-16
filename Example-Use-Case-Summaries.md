@@ -129,7 +129,9 @@ Requirement towards the IE :
 
 ## 12/ Utilisation of Semantic Information
 Who: Rainer Haener (GFZ)
+
 Context: Establishing a registry that maintains and manages the manifold of terms, concepts and relations between the scientific communities
+
 ### User Stories and Stakeholder Requirements
 1.	Provision of a knowledge management that supports a scientist in retrieving and processing information from geographically distributed and heterogeneous Borehole Information Systems
 In order to retrieve information from geographically distributed and heterogeneous systems, it is essential to establish common vocabularies that specify the terms, which are needed to identify the desired information across system and domain boundaries. A geologist for example is interested in boreholes that have reached a horizon of a certain age. According information is often encoded via the term “lastHorizon”, which however is not common among all of the various communities within the various drilling domains. Moreover, the information itself like the chrono or lithostratigraphical assignment varies significantly for example across German state boundaries. 
