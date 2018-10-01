@@ -3,6 +3,33 @@ G.doc will be used as a live stream to ease note taking during webconf [using th
 
 Main conclusions will be summarized in this wiki
 
+## October 2nd 13:00-14:30 (Paris Time Zone) Telco 6
+### Connexion details
+https://www4.gotomeeting.com/join/820704165
+
+2. Use your microphone and speakers (VoIP) - a headset is recommended. Or, call in using your telephone.
+
+NZ: +64 9 282 9510  
+AU: +61 2 8355 1038  
+IT: +39 0 230 57 81 80  
+NO: +47 21 93 37 37  
+DE: +49 693 8098 999  
+DK: +45 32 72 03 69  
+AT: +43 7 2081 5337  
+CH: +41 225 4599 60  
+SE: +46 853 527 818  
+FR: +33 187 210 241  
+US: +1 (571) 317-3117  
+IE: +353 15 295 146  
+FI: +358 942 72 0972  
+ES: +34 932 75 1230  
+NL: +31 207 941 375  
+BE: +32 28 93 7002  
+CA: +1 (647) 497-9373  
+GB: +44 20 3713 5011  
+Access Code: 820-704-165  Audio PIN will be displayed upon joining the web session.
+
+
 ## September 11th 13:00-14:30 (Paris Time Zone) Telco 5
 ### Main discussion topics
 - Newcomers intro : Frank (Geonovum)
