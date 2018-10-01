@@ -7,7 +7,7 @@ Main conclusions will be summarized in this wiki
 ### Connexion details
 https://www4.gotomeeting.com/join/820704165
 
-2. Use your microphone and speakers (VoIP) - a headset is recommended. Or, call in using your telephone.
+Use your microphone and speakers (VoIP) - a headset is recommended. Or, call in using your telephone.
 
 NZ: +64 9 282 9510  
 AU: +61 2 8355 1038  
