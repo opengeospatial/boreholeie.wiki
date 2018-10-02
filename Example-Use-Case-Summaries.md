@@ -196,6 +196,7 @@ Requirement towards the IE:
 - Check whether relevant ontologies and vocabularies can be integrated in a quick and easy way in the initial data collection (avoid classification and translation of data base content to the model) => see also use case #12
 - Explore how the information can be digested in a proper way by the end user (starting from, e.g. QGIS App-Schema plugin, and discuss potential specific solutions)
 - ? more to be defined
+- how to time stamp everything and roll-back to a previous version of the instance
 
 ## 15/ Borehole Management
 Who: Rainer Haener (GFZ)
