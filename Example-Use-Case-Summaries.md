@@ -184,7 +184,7 @@ Result is a downhole log
 Requirement towards the IE :
 - spectral reflectance logs. Quite dense data
 
-## 14/ Near-real time data (uncurated) from drill site for off-site science decision support
+## 14/ Serving shapshot(s) from drill site (uncurated) database for off-site science decision support
 Who: Henning Lorenz (UU)
 
 Context: Decision making support exists in commercial drilling management software and is often focussed on the technical drilling parameters. This use case explores in how far the model (eposb) chosen by the BoreholeIE is suitable for near-real time provision of scientific information from the drill site to the scientific manager (PI, or responsible geologist at ore exploration drillings) in order to provide sufficient information and support for off-site decision making and required control of the latter.
