@@ -21,7 +21,7 @@ Requirement towards the IE :
 - purpose/use
 - raw log
 - site data, i.e. elevations, location, etc
-- ...
+- ... all the information needed to curate Borehole data coming from drillers
 
 ## 2/ From raw driller log to geologist validated one
 Who : Sylvain, Mickaël (BRGM)
