@@ -3,6 +3,10 @@ G.doc will be used as a live stream to ease note taking during webconf [using th
 
 Main conclusions will be summarized in this wiki
 
+## October 15th 13:00-14:30 (Paris Time Zone) Telco 7
+### Connexion details to come
+
+
 ## October 2nd 13:00-14:30 (Paris Time Zone) Telco 6
 ### Connexion details
 https://www4.gotomeeting.com/join/820704165
