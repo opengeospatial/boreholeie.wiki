@@ -12,42 +12,48 @@ Definition : "A borehole is the generalized term for any narrow shaft drilled in
 ## Properties/Attributes
 ### identifier
 A unique identifier for the borehole and should be formatted as an absolute URI conformant to RFC 3986.
-
 _source : EPOS_
 
 ### name
 A human-readable display name for the borehole.
-
 _source : EPOS_
 
 ### description
 A human-readable description for the borehole. 
-
 _source : EPOS_
 
 ### purpose
 The purpose for which the borehole was drilled.
-
 _source : GeoSciML_
 
 ### status
 The current status of the borehole.
-
 _source : GeoSciML_
 
 ### drillingMethod
 The drilling method used for this borehole.
-
 _source : GeoSciML_
 
 ### operator
 The organisation or agency responsible for commissioning of the borehole (as opposed to the agency which drilled the borehole).
-
 _source : GeoSciML_
+
 ### driller
+The organisation responsible for drilling the borehole (as opposed to commissioning the borehole).
+_source : GeoSciML_
+
 ### drillStartDate
+The date of the start of drilling formatted according to ISO8601 (e.g., 2012-03-17).
+_source : GeoSciML_
+
 ### drillEndDate
+The date of the end of drilling formatted according to ISO8601 (e.g., 2012-03-28).
+_source : GeoSciML_
+
 ### startPoint
+The position relative to the ground surface where the borehole commenced.
+_source : GeoSciML_
+
 ### inclinationType
 ### boreholeMaterialCustodian
 ### boreholeLength_m
@@ -57,7 +63,6 @@ _source : GeoSciML_
 ### source
 ### parentBorehole_uri
 ### metadata_uri
-### genericSymbolizer
 ### shape
 ### cored
 ### accessToPhysicalDrillCore
