@@ -90,7 +90,7 @@ Requirement towards the IE :
 - JSON-LD :representation of that Borehole vCard and associated data. Reusing practices summarized in the recent OGC Environmental Linked Feature Interoperability Experiment (ELFIE) would make a lot of sense
 - for the JSON-LD context we will need a reference ontology to point to
 
-[Use case vocabulary]((Use-Case-vocab)-borehole-vCard)
+[Use case 8 vocabulary](https://github.com/opengeospatial/boreholeie/wiki/(Use-Case-Vocabulary)-borehole-vCard)
 
 ## 9/ Delivery of petroleum well header data and downhole log data from Geoscience Australia and the Australian National Offshore Petroleum Information System (www.ga.gov.au/nopims)
 Who : Ollie (GA), Jean-François (Energistics)
