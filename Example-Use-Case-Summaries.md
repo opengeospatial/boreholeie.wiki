@@ -86,10 +86,11 @@ Who : Eric (NR-CAN), Sylvain (BRGM), Henning Lorenz (UU)
 Context : enhance discoverability of borehole data through the Web. For example, in the context of the EU EPOS research infrastructure, GeoSciML Lite BoreholeView was re-used and extended to provide Borehole summary information in order to facilitate borehole data discovery. This summary information could be considered as a vCard for the Borehole.
 See : https://external.opengeospatial.org/twiki_public/GeoSciMLswg/SouthamptonGsmlSwgSept2017 -> Borehole_SimpleFeature_UML_model_Grellet.pptx
 
-
 Requirement towards the IE :
 - JSON-LD :representation of that Borehole vCard and associated data. Reusing practices summarized in the recent OGC Environmental Linked Feature Interoperability Experiment (ELFIE) would make a lot of sense
 - for the JSON-LD context we will need a reference ontology to point to
+
+[Use case vocabulary]((Use-Case-vocab)-borehole-vCard)
 
 ## 9/ Delivery of petroleum well header data and downhole log data from Geoscience Australia and the Australian National Offshore Petroleum Information System (www.ga.gov.au/nopims)
 Who : Ollie (GA), Jean-François (Energistics)
