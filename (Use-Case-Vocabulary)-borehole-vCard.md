@@ -1,5 +1,8 @@
 # Summary
-Building on GeoSciML Lite, EPOS expressed a first list of needs for the vCard
+A borehole vCard enables to discover borehole data through the Web.
+It contains core information describing a borehole, and provides enough 'hooks' to connect to the underneath borehole information system.
+
+The description below stems from EPOS which, building on GeoSciML Lite, EPOS expressed a first list of needs for the vCard. See : https://external.opengeospatial.org/twiki_public/GeoSciMLswg/SouthamptonGsmlSwgSept2017 -> Borehole_SimpleFeature_UML_model_Grellet.pptx
 
 # Terms
 ## Concept/Feature: Borehole
