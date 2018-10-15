@@ -14,7 +14,7 @@ But also geothermal probe deployment to assess subsurface heating storage capaci
 #### coupled borehole
 In case of 'Geothermal doublets'.
 #### geothermal exploitation type 
-missing in EPOS conceptual model -> subtype of borehole use ? -> GitHub issue
+subtype of borehole use in EPOS conceptual model
 #### Geo-ressource available
 Geologic Unit, Hydrogeo Unit, ...
 
