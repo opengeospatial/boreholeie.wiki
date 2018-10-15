@@ -24,7 +24,7 @@ Geologic Unit, Hydrogeo Unit, ...
 "Construction components of the geothermal borehole. These are particularly important to manage geothermal exploitation or when assessing results of TRT."
 ### Properties/Attributes
 #### surface installation
-out-of-scope ? -> GitHub issue
+out-of-scope ? -> https://github.com/opengeospatial/boreholeie/issues/17
 #### casing (tubage in French)
 #### sealing (coulis in French)
 #### pump
