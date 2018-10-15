@@ -33,7 +33,7 @@ Requirement towards the IE :
 - an observation workflow
 
 ## 3/ Water well
-Who : Sylvain (BRGM), Martin Nayembil (BGS), John Sharples (BoM)
+Who : Sylvain (BRGM), Martin Nayembil (BGS), John Sharples (BoM), Eric Boisvert (GSC)
 
 Context : National Ground Water Information Network
 
