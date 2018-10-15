@@ -7,7 +7,7 @@ Main conclusions will be summarized in this wiki
 ### Connexion details to come
 
 ## October 15th 13:00-14:30 (Paris Time Zone) Telco 7
-Recording available on the BoreholeIE page on the [OGC portal](https://portal.opengeospatial.org/?m=projects&a=view&project_id=577&tab=2)
+
 
 ### Main discussion topics
 * Work on use cases
@@ -49,7 +49,7 @@ Link to that page from the initial Usecase page (https://github.com/opengeospati
 - All : do this for your UseCase
 
 ## September 11th 13:00-14:30 (Paris Time Zone) Telco 5
-Recording available on the BoreholeIE page on the [OGC portal](https://portal.opengeospatial.org/?m=projects&a=view&project_id=577&tab=2)
+
 
 ### Main discussion topics
 - Newcomers intro : Frank (Geonovum)
