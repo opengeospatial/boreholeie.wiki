@@ -55,6 +55,8 @@ Requirements towards the IE :
 - Geothermal doublets : coupled borehole 
 - Geo-ressource available (geothermal field)
 
+[Use case 4 vocabulary](https://github.com/opengeospatial/boreholeie/wiki/(Use-Case-Vocabulary)-geothermal-borehole)
+
 ## 5/ Borehole for geotechnical investigation
 Who : Mickaël (BRGM), Jean-François (Energistics), Martin Nayembil (BGS) 
 
