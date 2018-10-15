@@ -3,7 +3,7 @@
 
 ### BoreholeIE Project Content
 [Use Case Summaries](https://github.com/opengeospatial/boreholeie/wiki/Example-Use-Case-Summaries)  
-[Retired Use Cases](https://github.com/opengeospatial/boreholeie/wiki/Retired-Use-Case)
+[Retired Use Cases](https://github.com/opengeospatial/boreholeie/wiki/Retired-Use-Cases)
 
 ### Reference Models
 TBD
