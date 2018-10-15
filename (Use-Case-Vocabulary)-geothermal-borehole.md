@@ -35,7 +35,7 @@ name, type, ...
 ### Definition
 "A thermal response test (TRT) is used to determine the thermal properties of the ground to assess the amount of heat that can be collected in order to heat habitations or other." EN wikipedia definition adapted
 A TRT is described by its inputs outputs, associated methods and observations."
--> GitHub issue : use EPOS/INspire monitoring facility to model TRT (signature class). One-off measurement also fall under INSPIRE def of monitoring facility. Just need to provide a way do dynamically add parameters (SamplingFeature type of parameter ?)
+-> https://github.com/opengeospatial/boreholeie/issues/18
 
 ### Properties/Attributes
 #### TRT method
