@@ -33,9 +33,9 @@ name, type, ...
 
 ## Concept/Feature: Thermal Response Test (TRT)
 ### Definition
-"A thermal response test (TRT) is used to determine the thermal properties of the ground to assess the amount of heat that can be collected in order to heat habitations or other." EN wikipedia definition adapted
-A TRT is described by its inputs outputs, associated methods and observations."
--> https://github.com/opengeospatial/boreholeie/issues/18
+"Thermal Response Test (TRT) is a measurement method to determine heat transfer properties of a borehole heat exchanger and surrounding ground in order to predict the thermal performance of a ground-source energy system." (from http://projects.gtk.fi/Annex21/trt.htm).
+
+how to model it -> https://github.com/opengeospatial/boreholeie/issues/18
 
 ### Properties/Attributes
 #### TRT method
