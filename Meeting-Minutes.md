@@ -11,6 +11,11 @@ Recording available on the BoreholeIE page on the [OGC portal](https://portal.op
 
 ### Main discussion topics
 * Work on use cases
+* * Use Case list freeze 
+* * * **end of October proposal validated**
+* * * UseCase 15 - retired
+
+
 * * Work procedure decribed in G.Docs
 * * * 1°/ describe each use case terms/vocab in a dedicated pages
 Link to that page from the initial Usecase page (https://github.com/opengeospatial/boreholeie/wiki/Example-Use-Case-Summaries example on UseCase 4)
@@ -18,6 +23,8 @@ Link to that page from the initial Usecase page (https://github.com/opengeospati
 * * * 3°/ when things missing/under question -> Github -> if feasible introduce the refrence to the Github issue in the Use Case page (example : https://github.com/opengeospatial/boreholeie/wiki/(Use-Case-Vocabulary)-geothermal-borehole )
 * * * After that we’ll have refined the scope of each UC and maybe merge some of them.
 - Use Case GitHub issues
+- - https://github.com/opengeospatial/boreholeie/issues/16
+- - https://github.com/opengeospatial/boreholeie/issues/17
 
 ### Main homeworks
 - Sylvain and colleague to start vocabulary page on UseCase 1
