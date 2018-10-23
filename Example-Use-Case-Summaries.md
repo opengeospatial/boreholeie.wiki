@@ -44,6 +44,8 @@ Requirement towards the IE:
 - pump/aquifer test
 - construction details/equipment
 
+[Use case 3 vocabulary](https://github.com/opengeospatial/boreholeie/wiki/(Use-Case-Vocabulary)-%233-Water-wells)
+
 ## 4/ Geothermal Boreholes
 Who : Sylvain (BRGM), Martin Nayembil (BGS) 
 
