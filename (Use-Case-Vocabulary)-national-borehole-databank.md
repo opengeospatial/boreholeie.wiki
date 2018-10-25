@@ -17,9 +17,13 @@ some time boreholes can have several identifiers. several organization assigning
 administrative unit on which the borehole is located -> https://github.com/opengeospatial/boreholeie/issues/10
 #### legal context
 https://github.com/opengeospatial/boreholeie/issues/8
-#### drilling details
 #### purpose/use
 
+## Concept/Feature: Borehole segment
+### Definition 
+"Drilling artefact. Sub-part of a Borehole." 
+### Properties/Attributes
+#### drilling details
 
 ## Concept/Feature: Reference Z 
 ### Definition 
@@ -54,5 +58,5 @@ Requirement towards the IE :
 borehole general details
 
 raw log
-site data, i.e. elevations, location, etc
+site data, i.e. elevations
 ... all the information needed to curate Borehole data coming from drillers
