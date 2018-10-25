@@ -3,7 +3,7 @@ Wells (and associated boreholes?) designed to intercept groundwater in an aquife
 *  extract groundwater for some use (agriculture, consumption, dewatering)
 *  monitor or investigate groundwater
 
-[To clarify: Does this include injection wells? Is anything further required to include them?]
+To clarify: Does this include injection wells? -> https://github.com/opengeospatial/boreholeie/issues/20
 
 # Terms
 ## Concept/Feature: Borehole
