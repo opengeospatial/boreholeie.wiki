@@ -60,7 +60,14 @@ Construction component of the Borehole (underground).
 #### type
 Casing, grouting, cement
 
-Requirement towards the IE :
+## Concept/Feature: Driller log
+### Definition
+Geological description provided by the driller
 
-raw log
+### Properties/Attributes
+#### from
+#### to
+#### lithology, geologic age
+
+Requirement towards the IE :
 site data... all the information needed to curate Borehole data coming from drillers
