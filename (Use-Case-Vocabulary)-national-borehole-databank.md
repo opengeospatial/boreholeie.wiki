@@ -11,9 +11,11 @@ For example, in France every type of Borehole (actually every hole deeper than 1
 #### identifier
 #### name
 #### geolocalisation: X, Y, SRS
+#### administrative location
+administrative unit on which the borehole is located -> https://github.com/opengeospatial/boreholeie/issues/10
 #### legal context
 https://github.com/opengeospatial/boreholeie/issues/8
-#### 
+
 
 ## Concept/Feature: Reference Z 
 ### Definition 
