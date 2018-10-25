@@ -1,5 +1,5 @@
 # Summary
-Context : national obligation for drillers to declare where, how, ... they drilled a Borehole and provide the description of what they observed (log) and associated documents (construction details).
+National obligation for drillers to declare where, how, ... they drilled a Borehole and provide the description of what they observed (log) and associated documents (end of drilling report, construction details).
 For example, in France every type of Borehole (actually every hole deeper than 10 meters) is to be declared even those used in Oil & Gas (embargo periods can apply). Similarly in Australia, any bore drilled for groundwater must be reported.
 
 # Terms
@@ -8,6 +8,23 @@ For example, in France every type of Borehole (actually every hole deeper than 1
 "A borehole is the generalized term for any narrow shaft drilled in the ground.". INSPIRE definition (removing ", either vertically, horizontally, or inclined." from the initial GeoSciML one).
 
 ### Properties/Attributes
+#### identifier
+#### name
+#### geolocalisation: X, Y, SRS
+#### legal context
+https://github.com/opengeospatial/boreholeie/issues/8
+#### 
+
+## Concept/Feature: Reference Z 
+### Definition 
+"Unique Z reference for the Borehole on which every Z related observation depends"
+### Properties/Attributes
+#### value
+#### vertical Reference system
+#### measurement method
+#### type of reference
+"where the reference was measurement (top of casing, ...")
+
 
 Requirement towards the IE :
 
