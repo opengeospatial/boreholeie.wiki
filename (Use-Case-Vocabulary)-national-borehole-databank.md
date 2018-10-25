@@ -9,6 +9,8 @@ For example, in France every type of Borehole (actually every hole deeper than 1
 
 ### Properties/Attributes
 #### identifier
+some time boreholes can have several identifiers. several organization assigning them a unique identifier
+-> https://github.com/opengeospatial/boreholeie/issues/16
 #### name
 #### geolocalisation: X, Y, SRS
 #### administrative location
