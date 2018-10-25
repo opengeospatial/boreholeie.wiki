@@ -21,6 +21,9 @@ https://github.com/opengeospatial/boreholeie/issues/8
 #### responsible parties
 custodian, operator
 #### status
+#### documentation
+National data bank managers still receive papers...
+https://github.com/opengeospatial/boreholeie/issues/12
 
 
 ## Concept/Feature: Borehole segment
