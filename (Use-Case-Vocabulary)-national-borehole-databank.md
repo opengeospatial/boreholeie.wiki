@@ -64,11 +64,11 @@ https://github.com/opengeospatial/boreholeie/issues/11
 #### type
 Casing, grouting, cement
 
-## Concept/Feature: Driller log
+## Concept/Feature: Driller logS
 ### Definition
 Geological description provided by the driller
 
 ### Properties/Attributes
 #### from
 #### to
-#### lithology, geologic age
+#### lithology, geologic age, mineral ressources
