@@ -66,7 +66,7 @@ Casing, grouting, cement
 
 ## Concept/Feature: Driller logS
 ### Definition
-Geological description provided by the driller
+Underground description provided by the driller
 
 ### Properties/Attributes
 #### from
