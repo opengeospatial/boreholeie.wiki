@@ -23,6 +23,8 @@ Requirement towards the IE :
 - site data, i.e. elevations, location, etc
 - ... all the information needed to curate Borehole data coming from drillers
 
+[Use case 1 vocabulary](https://github.com/opengeospatial/boreholeie/wiki/(Use-Case-Vocabulary)-national-borehole-databank )
+
 ## 2/ From raw driller log to geologist validated one
 Who : Sylvain, Mickaël (BRGM)
 
