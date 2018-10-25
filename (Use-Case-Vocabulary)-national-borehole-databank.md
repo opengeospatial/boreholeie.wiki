@@ -54,6 +54,7 @@ custodian, operator
 ## Concept/Feature: Borehole construction
 ### Definition 
 Construction component of the Borehole (underground). 
+https://github.com/opengeospatial/boreholeie/issues/11
 ### Properties/Attributes
 #### from
 #### to
