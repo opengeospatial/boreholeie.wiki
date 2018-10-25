@@ -18,6 +18,10 @@ administrative unit on which the borehole is located -> https://github.com/openg
 #### legal context
 https://github.com/opengeospatial/boreholeie/issues/8
 #### purpose/use
+#### responsible parties
+custodian, operator
+#### status
+
 
 ## Concept/Feature: Borehole segment
 ### Definition 
@@ -58,8 +62,5 @@ Casing, grouting, cement
 
 Requirement towards the IE :
 
-borehole general details
-
 raw log
-site data, i.e. elevations
-... all the information needed to curate Borehole data coming from drillers
+site data... all the information needed to curate Borehole data coming from drillers
