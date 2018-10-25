@@ -18,7 +18,6 @@ administrative unit on which the borehole is located -> https://github.com/openg
 #### legal context
 https://github.com/opengeospatial/boreholeie/issues/8
 
-
 ## Concept/Feature: Reference Z 
 ### Definition 
 "Unique Z reference for the Borehole on which every Z related observation depends"
@@ -29,6 +28,14 @@ https://github.com/opengeospatial/boreholeie/issues/8
 #### type of reference
 "where the reference was measurement (top of casing, ...")
 
+## Concept/Feature: Drilling campaign
+"A drilling campaign is a planned set of drilling carried out over a given period of time for a specific objective." (EPOS conceptual model)
+### Properties/Attributes
+#### identifier
+#### name
+#### bbox
+#### start/end date
+#### related boreholes
 
 Requirement towards the IE :
 
