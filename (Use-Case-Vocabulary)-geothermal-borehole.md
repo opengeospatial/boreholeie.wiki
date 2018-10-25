@@ -13,6 +13,7 @@ But also geothermal probe deployment to assess subsurface heating storage capaci
 #### geolocalisation: X, Y, SRS
 #### coupled borehole
 In case of 'Geothermal doublets'.
+-> https://github.com/opengeospatial/boreholeie/issues/9
 #### geothermal exploitation type 
 subtype of borehole use in EPOS conceptual model
 #### Geo-ressource available
