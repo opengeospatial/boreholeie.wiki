@@ -17,6 +17,9 @@ some time boreholes can have several identifiers. several organization assigning
 administrative unit on which the borehole is located -> https://github.com/opengeospatial/boreholeie/issues/10
 #### legal context
 https://github.com/opengeospatial/boreholeie/issues/8
+#### drilling details
+#### purpose/use
+
 
 ## Concept/Feature: Reference Z 
 ### Definition 
@@ -37,11 +40,19 @@ https://github.com/opengeospatial/boreholeie/issues/8
 #### start/end date
 #### related boreholes
 
+## Concept/Feature: Borehole construction
+### Definition 
+Construction component of the Borehole (underground). 
+### Properties/Attributes
+#### from
+#### to
+#### type
+Casing, grouting, cement
+
 Requirement towards the IE :
 
 borehole general details
-drilling details
-purpose/use
+
 raw log
 site data, i.e. elevations, location, etc
 ... all the information needed to curate Borehole data coming from drillers
