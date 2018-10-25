@@ -24,6 +24,9 @@ https://github.com/opengeospatial/boreholeie/issues/8
 "Drilling artefact. Sub-part of a Borehole." 
 ### Properties/Attributes
 #### drilling details
+#### azimuth
+#### inclination
+#### start/end depth
 
 ## Concept/Feature: Reference Z 
 ### Definition 
