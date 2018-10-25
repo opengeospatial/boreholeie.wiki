@@ -72,6 +72,3 @@ Geological description provided by the driller
 #### from
 #### to
 #### lithology, geologic age
-
-Requirement towards the IE :
-site data... all the information needed to curate Borehole data coming from drillers
