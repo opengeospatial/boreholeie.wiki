@@ -1,4 +1,4 @@
-# UC Position Arbitratry feature along a borehole
+# UC Position Arbitrary features along a borehole
 
 This use case describes the need to provide various communities, possibly outside geoscience, with a consistent way to present their data in the context of a borehole.    This might mean a pattern over existing model (such as O&M) or by proposing new features. It might also extent to communities with well developed model that includes the concept of borehole and allow them to tie features of their model and expose them using the "standard" borehole.  
 
@@ -20,6 +20,57 @@ Exposing data that is not following OGC standard (non feature model, or maybe ev
 ## Requirements
 
 * shall not force any modification to hosted model (ie, CityGML)
-* the borehole positionning should provide enough information for a client application to plot the extent of the features on a 3D map, regardless of the hosted model
-* a data provider shall be able to provide its data using various referencing system and be able to convert from one to the other (so, the positionning system shall provide all the necessary information to do so)
+* the borehole positioning should provide enough information for a client application to plot the extent of the features on a 3D map, regardless of the hosted model
+* a data provider shall be able to provide its data using various referencing system and be able to convert from one to the other (so, the positioning system shall provide all the necessary information to do so)
+
+
+## Vocabulary
+
+Term of importance when referring to position of things in the context of a borehole
+
+### Collar position (fr: orifice)
+
+The beginning point of a shaft or drill hole, the surface. (Termium http://www.btb.termiumplus.gc.ca/tpv2alpha/alpha-eng.html?lang=eng&srchtxt=collar&i=1&index=alt&sg_kp_wet=64559&fchrcrdnm=21#fichesauve-saverecord21 ) 
+
+Position (3D Point) of the hole on the surface of the ground. 
+
+### Borehole trajectory (fr: trajectoire du forage)
+
+Tridimensional path of the hole in the ground.  Geometric shape (Curve or tube) representing this path.  Geometry can also be represented as a series of distance measurements from the origin and orientation vectors (taken with a tropari for example) from which the positions can be calculated.
+
+syn: borehole path.
+
+###  Measured Depth (MD) (fr: Profondeur mesurée)
+
+Depth measured along the borehole trajectory.
+https://en.wikipedia.org/wiki/Depth_in_a_well
+
+### True vertical depth (TVD) (fr: Profondeur verticale réelle)
+
+True elevation of a point along the borehole trajectory with reference to a datum
+https://en.wikipedia.org/wiki/Depth_in_a_well
+
+### Depth (Profondeur)
+
+Vertical (or "parallel to gravity line") distance from a datum.  
+
+Note: depth from Ellipsoid if normally called "Elevation" (fr: Altitude ?)
+Note: depth is often expressed using a positive number downward, while elevation is upward
+
+### Borehole origin
+
+Origin of a local datum for a borehole.  Depth, but also relative position, are often expressed relative to an construction element of the borehole or the local elevation (ground level).
+
+Driller use different datum  (most of the list of from wikipedia : https://en.wikipedia.org/wiki/Depth_in_a_well) 
+   * ground level (GL) - or Othographic,
+   * drilling rig floor (DF), 
+   * rotary table (RT), 
+   * kelly bushing (KB) 
+   * curb-stone (fr: margelle) or top of casing (fr: sommet du tubage) - often use for water wells as position of the ground is not precise (or not always apparent, ie: during winter), similar to GL, but with a local offset.  
+
+To compare position of features from one borehole to another, they must be converted to a common datum, such as mean sea level (MSL)- or Ellipsoidal datum.  Note that, while often called "absolute" elevations, there are not since they are based on a defined datum.
+
+
+
+
 
