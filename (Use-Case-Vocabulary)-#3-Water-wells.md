@@ -6,7 +6,7 @@ Wells (and associated boreholes?) designed to intercept groundwater in an aquife
 To clarify: Does this include injection wells? -> https://github.com/opengeospatial/boreholeie/issues/20
 
 # Terms
-## Concept/Feature: Borehole
+## Concept/Feature: Borehole (fr: Puits or Forage)
 ### Definition
 A borehole is the generalized term for any narrow shaft drilled in the ground. INSPIRE definition (removing ", either vertically, horizontally, or inclined." from the initial GeoSciML one).
 
@@ -16,7 +16,7 @@ A borehole is the generalized term for any narrow shaft drilled in the ground. I
 #### Owner
 #### geolocalisation: X, Y, SRS
 #### Elevation(s)
-Natural surface elevation
+Natural surface elevation.  Elevation from a reference (datum)
 #### Nested borehole
 In case of bores located in the same site or collocated in the same drill hole
 #### Geo-resource available
@@ -24,28 +24,64 @@ Geologic Unit, Hydrogeo Unit, ...
 #### Drill method
 Details about the method used to drill hole (auger, percussion, down hole hammer, etc).
 #### Date of drilling
-Drilling began... drilling completed...
-#### Status of hole
-functioning, decommissioned, collapsed, abandoned...
-#### Date of decommissioning
+Drilling began... drilling completed...  
+
+#### Status of hole 
+
+Current status of the well. functioning, decommissioned, collapsed, abandoned...
+
+#### Date of decommissioning (also, Date of Abandon) 
+
 Decommissioned on <date> by method of...
 
-## Concept/Feature: Construction
+#### Well purpose
+
+Purpose of well, e.g. extraction, injection, observation, dewatering, cathodic protection, decontamination, disposal, FlowingShot, Geotechnical, Mineral, MonitoringlevelHead, MonitoringQuality,  Oil, OilExploratory, Seismic, WaterExploratory, etc.
+
+#### Water use
+
+Current use of the water extracted from the well : (E.g. Agricultural, Domestic, Industrial, Recreation.)
+
+
+## Concept/Feature: Construction (fr: aménagement)
 ### Definition 
 Construction components of the water well, expressed as applying to discrete section sections of the borehole. Includes casing size and material, grouting, screened interval(s), gravel pack, etc. 
 ### Properties/Attributes
 #### surface installation
 Details of surface construction are out-of-scope ? -> https://github.com/opengeospatial/boreholeie/issues/17
 #### Number of pipes constructed within hole
-#### Casing (per pipe) (tubage in French)
+#### Casing (per pipe) (fr: tubage)
 Since surface construction is out of scope, casing details need to include pipe stick-up. May be needed to convert measurements in to absolute elevations (e.g. above sea level) 
-#### sealing (coulis in French)
-#### Pump
+
+#### sealing (fr: Coulis ? == grout ?)
+
+Note: There is ambuiguities between sealing (grouting) the area between the casing and the borehole and completely sealing the well (permanently or temporarily abandoning it) .  In the last case "plugging" may be used.  Often use the same material (bentonite, cement, shale) but filling a different hole.
+
+#### Grouting ( Sealing ?)  (fr: scellement)
+
+Procedure used to water/vermin proof the area between the casing and the borehole wall (see Annulus).  Grouting prevent vertical movement of water between the aquifer and the surface, such as potentially contaminated water, gaz  or organic matter that c.  This is of particular importance in flood plains where large quantity of surface material can be mobilised from the flooded area.
+
+##### Sealing (Grouting?) material 
+
+Material used to seal the space between the casing and the borehole walls. Eg bentonite, ciment 
+
+#### Plugging (fr: scellement ?)
+
+Procedure to permanently or temporarily stop vertical movement of water inside or outside the casing.
+
+##### Plugging material (Matériel de scellage)
+
+Material used to plug the well (eg, ciment, shale, bentonite)
+
+
+#### Pump (fr: Pompe)
 Type, capacity, depth of pump if present
-#### Probe
+
+#### Probe (fr:Sonde)
 Type, installation details, what is this probe measuring? [probe may be independent of the construction. Are probes and the data measured from them in scope? It seems to me that these are beyond the scope of describing the bore]
 
-## Concept/Feature: Borehole Log
+## Concept/Feature: Borehole Log  (fr: Journal de forage)
+
 ### Definition
 A description of a physical feature along the length of a borehole. May be continuous data (i.e. downhole geophysical) or discrete sections (i.e. geologist log). [Do we need separate concepts for continuous and discrete logs?]
 ### Properties/Attributes
@@ -58,7 +94,7 @@ Important where cores may be reinterpreted or downhole geophysics run some time 
 #### Log method
 Interpretation from samples, measured from probe, ...
 
-## Concept/Feature: Bore yield
+## Concept/Feature: Bore yield (fr:Productivité du puits)
 ### Definition
 A measure of the volume of groundwater that can be extracted from the bore, in rate expressed as <volume> per <time>. Includes information about the measurement of yield.
 ### Properties/Attributes
@@ -66,16 +102,16 @@ A measure of the volume of groundwater that can be extracted from the bore, in r
 #### Method of determining
 Could link to a pump test
 
-## Concept/Feature: Pump test
+## Concept/Feature: Pump test (fr: test de pompage)
 ### Definition
 A test of the constructed well to determine properties of the well and aquifer when the well is in operation. [There is a lot to cover in a pump test and a lot of variation in how it is performed and analysed. I think we need to make a decision on scope here. What is practical to include in the IE?]
 ### Properties/Attributes
 #### Method
 Pump and recovery, step test, stress test... [Maybe a link to published document is the easiest solution here. Otherwise we need to describe observation piezos, their relation to the pumped bore, draw-down curves etc etc.]
-#### Yield
-#### Aquifer storativity
-#### Aquifer transmitivity
-#### Well efficiency 
+#### Yield (fr: Productivité)
+#### Aquifer storativity 
+#### Aquifer transmitivity (fr: transmissivité)
+#### Well efficiency  (fr: Performance du puits)
 
 
 ## Concept/Feature: Administrative overlay
