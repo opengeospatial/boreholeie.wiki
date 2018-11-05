@@ -15,8 +15,12 @@ For geotechnical data, the AGS format is the the industry standard for the elect
 #### identifier
 #### name
 #### geolocalisation: X, Y, SRS
-#### Depth
-#### Type - drilling method 
+#### Depth (Final)
+#### Ground level relative to datum
+#### drilling method
+#### start date
+#### end date
+#### purpose
 
 ## Concept/Feature: Borehole log
 ### Definition
