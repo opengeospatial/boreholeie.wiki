@@ -72,6 +72,8 @@ Requirement towards the IE :
 - detailed geotechnical tests results
 - details observation acquired down the hole (ex : borehole televiewer)
 
+[Use case 5 vocabulary](https://github.com/opengeospatial/boreholeie/wiki/(Use-Case-Vocabulary)-Geotechnical-borehole)
+
 ## 6/ Generic positioning of features on a borehole coordinate system
 Who : Eric (NR-CAN), Mickaël (BRGM), Henning Lorenz (UU)
 
