@@ -77,14 +77,14 @@ Who : Eric (NR-CAN), Mickaël (BRGM), Henning Lorenz (UU)
 
 - ability to position features from any domain along a borehole
 - definition of various positioning systems (eg: tropari, absolute, relative, etc.)
-- [Detailed Use case]((Use-Case)-Generic-Positionning-along-a-borehole)
+- [Use case 6 vocabulary]((Use-Case)-Generic-Positionning-along-a-borehole)
 
 ## 7/ Representation of temporal information about and/or positioned on a borehole
 Who : Eric (NR-CAN), Ollie (GA)
 
 - representation of borehole status (active, inactive, in production, etc.) in time
 - representation of changes to borehole (headwork, deepening, etc..)
-- [Detailed use case]((Use-Case)-Representation-of-temporal-information-about-and-or-positioned-on-a-borehole)
+- [Use case 7 vocabulary]((Use-Case)-Representation-of-temporal-information-about-and-or-positioned-on-a-borehole)
 
 ## 8/ Core set of attribute to create a borehole vCard (c)2017 S.Grellet
 Who : Eric (NR-CAN), Sylvain (BRGM), Henning Lorenz (UU)
