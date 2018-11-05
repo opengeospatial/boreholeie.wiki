@@ -142,7 +142,7 @@ Borehole measurements are nearly the only way to verify geological or geophysica
 1.	The Infrastructure shall provide both, Geological Models and Borehole Logs in a common and standardised encoding
 ### Test Cases
 1.	Recognition of Geological Structures (e.g., horizons) from Borehole Logs
-
+[Use case 11 vocabulary](https://github.com/opengeospatial/boreholeie/wiki/(Use-Case-Vocabulary)-%233-Correlation )
 ## 12/ Sharing borehole related vocabularies
 Who : Yan Liu (3GS), Ollie Raymond (GA)
 
