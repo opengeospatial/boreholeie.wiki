@@ -73,4 +73,4 @@ For geotechnical data, the AGS format is the the industry standard for the elect
 ## Concept/Feature: Project/Definition of data types/Units/Associated Files
 ### Definition
 These are concepts that support the use and generation of the AGS Format but does not directly affect the use of the data.
-Details of the Site Investigation Report:
+Details of the Site Investigation Report: Also the project information could capture the terms and conditions for that project.
