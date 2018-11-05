@@ -25,3 +25,10 @@ A Digital Model is the approximation of a geological structure by either explici
 ## Concept/Feature: Numerical Model
 ### Definition
 "In geology, numerical modeling is a widely applied technique to tackle complex geological problems by computational simulation of geological scenarios." (Wikipedia)
+
+## Concept/Feature: Correlation
+### Definition
+" is any statistical relationship, whether causal or not, between two random variables or bivariate data. In the broadest sense correlation is any statistical association, though in common usage it most often refers to how close two variables are to having a linear relationship with each other.", (Wikipedia).
+
+A correlation in the propsed use cases could be provided by comparing the depth information of a geological horizon, which was numerically modelled with information from a borehole log.
+
