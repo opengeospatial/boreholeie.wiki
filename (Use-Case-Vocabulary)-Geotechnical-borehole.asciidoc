@@ -21,18 +21,23 @@ For geotechnical data, the AGS format is the the industry standard for the elect
 ## Concept/Feature: Borehole log
 ### Definition
 "Log representing the field geological descriptions - Lithology, stratigraphy and unit descriptions at downhole intervals."
+
 ## Concept/Feature: Coring Information - RQD and percentage recovery - Insitu
 ### Definition
 "
+
 ## Concept/Feature: Standard Penetration Test - In-situ 
 ### Definition
 "
+
 ## Concept/Feature: Fracture Index - In-situ 
 ### Definition
 "
+
 ## Concept/Feature: Water Strike - In-situ 
 ### Definition
 "
+
 ## Concept/Feature: Sample 
 ### Definition
 "Sample information for which various tests are conducted.
@@ -43,6 +48,7 @@ For geotechnical data, the AGS format is the the industry standard for the elect
 ## Concept/Feature: Compaction Tests - Sample
 ### Definition
 "
+
 ## Concept/Feature: Consolidation Tests - Sample
 ### Definition
 "
