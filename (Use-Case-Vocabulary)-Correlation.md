@@ -14,6 +14,7 @@ Establishing the utilisation of borehole information within geoscientific infras
 
 "Geological structures are structures in the Earth's crust that have geological causes. There are many types of geological structures and these can have several causes. For example, tectonics caused widespread deformation of the crust like fractures and folds. Volcanism can also cause various geological structures such as volcanoes or intrusions."(fossil.net)
 
+An example is a geological horizon like "The Cretaceous–Paleogene (K–Pg) boundary, formerly known as the Cretaceous–Tertiary (K-T) boundary,[a] is a geological signature, usually a thin band of rock", (Wikipedia). Borehole Logs can be used to verify or adapt existing 3D-Models of a specific structure.
 ## Concept/Feature: Borehole Log
 ### Definition
 
