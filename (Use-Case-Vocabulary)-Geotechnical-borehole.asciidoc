@@ -1,1 +1,62 @@
-Boreholes drilled for the purposes of site investigation. In-situ borehole measurements and results of geotechnical laboratory tests are taken on samples to gain an understanding of the engineering properties of rocks and soils. 
+# Summary
+Boreholes drilled for the purposes of site investigations. In-situ borehole measurements and results of geotechnical laboratory tests are taken on samples to gain an understanding of the engineering properties of rocks and soils. 
+
+For geotechnical data, the AGS format is the the industry standard for the electronic transfer of this data.
+-> https://www.ags.org.uk/data-format/
+
+# Terms
+## Concept/Feature: Borehole
+### Definition
+"A borehole is the generalized term for any narrow shaft drilled in the ground.". INSPIRE definition (removing ", either vertically, horizontally, or inclined." from the initial GeoSciML one).
+
+### Properties/Attributes
+#### identifier
+#### name
+#### geolocalisation: X, Y, SRS
+#### Depth
+#### Type - drilling method 
+
+## Concept/Feature: Borehole log
+### Definition
+"Log representing the field geological descriptions - Lithology, stratigraphy and unit descriptions at downhole intervals."
+## Concept/Feature: Coring Information - RQD and percentage recovery - Insitu
+### Definition
+"
+## Concept/Feature: Standard Penetration Test - In-situ 
+### Definition
+"
+## Concept/Feature: Fracture Index - In-situ 
+### Definition
+"
+## Concept/Feature: Water Strike - In-situ 
+### Definition
+"
+## Concept/Feature: Sample 
+### Definition
+"Sample information for which various tests are conducted.
+
+## Concept/Feature: Aggregate Laboratory Rock Testing - Sample
+### Definition
+"
+## Concept/Feature: Compaction Tests - Sample
+### Definition
+"
+## Concept/Feature: Consolidation Tests - Sample
+### Definition
+"
+## Concept/Feature: Classification Tests - Sample
+### Definition
+"Moisture content, density, plasticity index
+
+## Concept/Feature: Strength Tests - Sample
+### Definition
+"Uniaxial and triaxial strength tests
+
+## Concept/Feature: Particle Size Tests - Sample
+### Definition
+"Uniaxial and triaxial strength tests
+
+## Concept/Feature: Project/Definition of data types/Units/Associated Files
+### Definition
+These are concepts that support the use and generation of the AGS Format but does not directly affect the use of the data.
+Details of the Site Investigation Report:
