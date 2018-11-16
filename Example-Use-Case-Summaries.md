@@ -207,3 +207,5 @@ Requirement towards the IE:
 - Explore how the information can be digested in a proper way by the end user (starting from, e.g. QGIS App-Schema plugin, and discuss potential specific solutions)
 - ? more to be defined
 - how to time stamp everything and roll-back to a previous version of the instance
+
+[Use case 14 vocabulary](./(Use-Case-Vocabulary)-Off-site-science-support)
