@@ -1,4 +1,4 @@
-# Use case vocabulary "Off-site science support"
+# Summary
 Definition of terms used for describing the content (features/attributes) that is used for UC14 "Off-site science support". This vocabulary includes all features and their attributes from the data tables that are created from/by the Drilling Information System (DIS), which is used to document the scientific data acquisition and physical drilling progress at research drillings by IODP & ICDP. *The features/attributes that are relevant for the use case will be selected in the course of the work.*
 
 **Note:** The IODP/ICDP naming convention is the basis for identifying a specific feature. The naming is hierarchical and an example given at the description of the respective concept/feature below.
