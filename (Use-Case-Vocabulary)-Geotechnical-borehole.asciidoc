@@ -10,7 +10,9 @@ Tentative of having a web compliant exchange format (XML) for AGS was pushed by 
 -> https://www.diggsml.org/
 
 In France, the MINnD UC8-GT (on going project) propose a conceptual model for Geotechnical investigations.
+
 In Germany, GeoValML (on going project) propose a similar approach.
+
 Both projects were presented in GeoScienceDWG in Stuttgart and rely on ISO19156
 -> http://external.opengis.org/twiki_public/GeoScienceDWG/WebHome
 
