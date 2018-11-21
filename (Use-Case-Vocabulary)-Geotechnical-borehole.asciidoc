@@ -13,7 +13,7 @@ In France, the MINnD UC8-GT (on going project) propose a conceptual model for Ge
 
 In Germany, GeoValML (on going project) propose a similar approach.
 
-Both projects were presented in GeoScienceDWG in Stuttgart and rely on ISO19156
+Both projects were presented in the GeoScienceDWG session in Stuttgart TC and rely on ISO19156
 -> http://external.opengis.org/twiki_public/GeoScienceDWG/WebHome
 
 
