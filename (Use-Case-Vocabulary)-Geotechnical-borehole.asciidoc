@@ -12,8 +12,9 @@ Tentative of having a web compliant exchange format (XML) for AGS was pushed by 
 MINnD UC8-GT (on going project) propose a conceptual model for Geotechnical investigations.
 -> http://minnd.fr/en
 
-# Terms
-## Concept/Feature: Borehole
+# Concept/Feature
+
+## Borehole
 ### Definition
 "A borehole is the generalized term for any narrow shaft drilled in the ground.". INSPIRE definition (removing ", either vertically, horizontally, or inclined." from the initial GeoSciML one).
 
@@ -30,8 +31,8 @@ In French distinction exist between two terms "Sondage" and "Forage". The first 
 #### end date
 #### purpose
 
-___________________________
-## Associated Observations & Measurements on borehole
+
+# Associated Observations & Measurements on borehole
 ### Definition
 "Tests and analysis made on the field. FOI = Borehole"
 
@@ -55,8 +56,7 @@ ___________________________
 ### Definition
 "
 
-________________________
-## Associated Observations & Measurements on sample
+# Associated Observations & Measurements on sample
 ### Definition
 "Tests and analysis made on what has been extracted from the borehole. FOI = Sample"
 
