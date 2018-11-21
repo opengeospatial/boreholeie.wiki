@@ -1,15 +1,23 @@
 # Summary
 
+Boreholes drilled for the purposes of site investigations. In-situ borehole measurements and results of geotechnical laboratory tests are taken on samples to gain an understanding of the engineering properties of rocks and soils.
+Several geotechnical in-situ tests do not rely on borehole.
 
-
-Boreholes drilled for the purposes of site investigations. In-situ borehole measurements and results of geotechnical laboratory tests are taken on samples to gain an understanding of the engineering properties of rocks and soils. 
 In UK, for geotechnical data, the AGS format is the the industry standard for the electronic transfer of this data.
 -> https://www.ags.org.uk/data-format/
+
+Tentative of having a web compliant exchange format (XML) for AGS was pushed by DIGGS
+-> https://www.diggsml.org/
+
+MINnD UC8-GT (on going project) propose a conceptual model for Geotechnical investigations.
+-> http://minnd.fr/en
 
 # Terms
 ## Concept/Feature: Borehole
 ### Definition
 "A borehole is the generalized term for any narrow shaft drilled in the ground.". INSPIRE definition (removing ", either vertically, horizontally, or inclined." from the initial GeoSciML one).
+
+In French distinction exist between two terms "Sondage" and "Forage". The first is used for a drill that aimed at studying the sub-soil, while the second is dedicated for the exploitation of something located in the sub-soil (eg water, oil, ...).
 
 ### Properties/Attributes
 #### identifier
@@ -22,55 +30,68 @@ In UK, for geotechnical data, the AGS format is the the industry standard for th
 #### end date
 #### purpose
 
-## Concept/Feature: Borehole log
+___________________________
+## Associated Observations & Measurements on borehole
+### Definition
+"Tests and analysis made on the field. FOI = Borehole"
+
+## Associated O&M: Geology log
 ### Definition
 "Log representing the field geological descriptions - Lithology, stratigraphy and unit descriptions at downhole intervals."
 
-## Concept/Feature: Coring Information - RQD and percentage recovery - Insitu
+## Associated O&M: Coring Information - RQD and percentage recovery - Insitu
 ### Definition
 "
 
-## Concept/Feature: Standard Penetration Test - In-situ 
+## Associated O&M: Standard Penetration Test - In-situ 
 ### Definition
 "
 
-## Concept/Feature: Fracture Index - In-situ 
+## Associated O&M: Fracture Index - In-situ 
 ### Definition
 "
 
-## Concept/Feature: Water Strike - In-situ 
+## Associated O&M: Water Strike - In-situ 
 ### Definition
 "
+
+________________________
+## Associated Observations & Measurements on sample
+### Definition
+"Tests and analysis made on what has been extracted from the borehole. FOI = Sample"
 
 ## Concept/Feature: Sample 
 ### Definition
-"Sample information for which various tests are conducted.
+"Sample information for which various tests are conducted"
 
-## Concept/Feature: Aggregate Laboratory Rock Testing - Sample
+## Associated O&M: Aggregate Laboratory Rock Testing - Sample
 ### Definition
 "
 
-## Concept/Feature: Compaction Tests - Sample
+## Associated O&M: Compaction Tests - Sample
 ### Definition
 "
 
-## Concept/Feature: Consolidation Tests - Sample
+## Associated O&M: Consolidation Tests - Sample
 ### Definition
 "
 
-## Concept/Feature: Classification Tests - Sample
+## Associated O&M: Classification Tests - Sample
 ### Definition
 "Moisture content, density, plasticity index
 
-## Concept/Feature: Strength Tests - Sample
+
+## Associated O&M: Strength Tests - Sample
 ### Definition
 "Uniaxial and triaxial strength tests
 
-## Concept/Feature: Particle Size Tests - Sample
+## Associated O&M: Particle Size Tests - Sample
 ### Definition
 "Uniaxial and triaxial strength tests
 
+________________________________________
 ## Concept/Feature: Project/Definition of data types/Units/Associated Files
 ### Definition
 These are concepts that support the use and generation of the AGS Format but does not directly affect the use of the data.
 Details of the Site Investigation Report: Also the project information could capture the terms and conditions for that project.
+-> Specicific to AGS
