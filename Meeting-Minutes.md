@@ -3,8 +3,11 @@ G.doc will be used as a live stream to ease note taking during webconf [using th
 
 Main conclusions will be summarized in this wiki
 
-## November 5th 13:00-14:30 (Paris Time Zone) Telco 8
+## November 22nd 13:00-14:30 (Paris Time Zone) Telco 9
 ### Connexion details to come
+
+## November 5th 13:00-14:30 (Paris Time Zone) Telco 8
+### Connexion details
 https://www4.gotomeeting.com/join/134373741
 
 Use your microphone and speakers (VoIP) - a headset is recommended. Or, call in using your telephone.
