@@ -36,27 +36,34 @@ In French distinction exist between two terms "Sondage" and "Forage". The first 
 ### Definition
 "Sample information for which various tests are conducted"
 
+## Concept/Feature: Project/Definition of data types/Units/Associated Files
+### Definition
+These are concepts that support the use and generation of the AGS Format but does not directly affect the use of the data.
+Details of the Site Investigation Report: Also the project information could capture the terms and conditions for that project.
+-> Speciific to AGS
+
+
 # Associated Observations & Measurements on borehole
 ### Definition
 "Tests and analysis made on the field. FOI = Borehole"
 
-## Associated O&M: Geology log
+## Geology log
 ### Definition
 "Log representing the field geological descriptions - Lithology, stratigraphy and unit descriptions at downhole intervals."
 
-## Associated O&M: Coring Information - RQD and percentage recovery - Insitu
+## Coring Information - RQD and percentage recovery - Insitu
 ### Definition
 "
 
-## Associated O&M: Standard Penetration Test - In-situ 
+## Standard Penetration Test - In-situ 
 ### Definition
 "
 
-## Associated O&M: Fracture Index - In-situ 
+## Fracture Index - In-situ 
 ### Definition
 "
 
-## Associated O&M: Water Strike - In-situ 
+## Water Strike - In-situ 
 ### Definition
 "
 
@@ -65,33 +72,27 @@ In French distinction exist between two terms "Sondage" and "Forage". The first 
 "Tests and analysis made on what has been extracted from the borehole. FOI = Sample"
 
 
-## Associated O&M: Aggregate Laboratory Rock Testing - Sample
+## Aggregate Laboratory Rock Testing - Sample
 ### Definition
 "
 
-## Associated O&M: Compaction Tests - Sample
+## Compaction Tests - Sample
 ### Definition
 "
 
-## Associated O&M: Consolidation Tests - Sample
+## Consolidation Tests - Sample
 ### Definition
 "
 
-## Associated O&M: Classification Tests - Sample
+## Classification Tests - Sample
 ### Definition
 "Moisture content, density, plasticity index
 
 
-## Associated O&M: Strength Tests - Sample
+## Strength Tests - Sample
 ### Definition
 "Uniaxial and triaxial strength tests
 
-## Associated O&M: Particle Size Tests - Sample
+## Particle Size Tests - Sample
 ### Definition
 "Uniaxial and triaxial strength tests
-
-## Concept/Feature: Project/Definition of data types/Units/Associated Files
-### Definition
-These are concepts that support the use and generation of the AGS Format but does not directly affect the use of the data.
-Details of the Site Investigation Report: Also the project information could capture the terms and conditions for that project.
--> Specicific to AGS
