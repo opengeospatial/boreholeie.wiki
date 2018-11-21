@@ -18,7 +18,7 @@ MINnD UC8-GT (on going project) propose a conceptual model for Geotechnical inve
 ### Definition
 "A borehole is the generalized term for any narrow shaft drilled in the ground.". INSPIRE definition (removing ", either vertically, horizontally, or inclined." from the initial GeoSciML one).
 
-In French distinction exist between two terms "Sondage" and "Forage". The first is used for a drill that aimed at studying the sub-soil, while the second is dedicated for the exploitation of something located in the sub-soil (eg water, oil, ...).
+In French distinction exist between two terms "Sondage" and "Forage". The first is used for a drill that aimed at studying the sub-soil, while the second is used when the drilled is done in order to exploit a subsurface resource (eg water, oil, ...).
 
 ### Properties/Attributes
 #### identifier
