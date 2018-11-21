@@ -32,7 +32,7 @@ In French distinction exist between two terms "Sondage" and "Forage". The first 
 #### purpose
 
 
-## Concept/Feature: Sample 
+## Sample 
 ### Definition
 "Sample information for which various tests are conducted"
 
