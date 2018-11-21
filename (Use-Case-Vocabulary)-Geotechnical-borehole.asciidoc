@@ -32,6 +32,10 @@ In French distinction exist between two terms "Sondage" and "Forage". The first 
 #### purpose
 
 
+## Concept/Feature: Sample 
+### Definition
+"Sample information for which various tests are conducted"
+
 # Associated Observations & Measurements on borehole
 ### Definition
 "Tests and analysis made on the field. FOI = Borehole"
@@ -60,9 +64,6 @@ In French distinction exist between two terms "Sondage" and "Forage". The first 
 ### Definition
 "Tests and analysis made on what has been extracted from the borehole. FOI = Sample"
 
-## Concept/Feature: Sample 
-### Definition
-"Sample information for which various tests are conducted"
 
 ## Associated O&M: Aggregate Laboratory Rock Testing - Sample
 ### Definition
@@ -89,7 +90,6 @@ In French distinction exist between two terms "Sondage" and "Forage". The first 
 ### Definition
 "Uniaxial and triaxial strength tests
 
-________________________________________
 ## Concept/Feature: Project/Definition of data types/Units/Associated Files
 ### Definition
 These are concepts that support the use and generation of the AGS Format but does not directly affect the use of the data.
