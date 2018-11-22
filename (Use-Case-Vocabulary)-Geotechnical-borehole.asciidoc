@@ -44,14 +44,14 @@ In French distinction exist between two terms "Sondage" and "Forage". The first 
 ## Project/Definition of data types/Units/Associated Files
 ### Definition
 These are concepts that support the use and generation of the AGS Format but does not completely affect the use of the data. Details of the Site Investigation Report: Also the project information could capture the terms and conditions for that project. Some of these concepts/groups (e.g. abbr, units, types) are however, necessary to understand some parameters attributed in the data. 
-The list of In full these data groups within the data dictionary are:
-PROJ - Project Information
-ABBR - Abbreviation Definitions
-DICT - User defined Groups and Headings
-FILE - Associated files
-TRAN - Data File Transmission Information / Data Status
-TYPE - Definition of Data Types
-UNIT - Definition of Units
+#List of these data groups within the data dictionary:
+#PROJ - Project Information
+#ABBR - Abbreviation Definitions
+#DICT - User defined Groups and Headings
+#FILE - Associated files
+#TRAN - Data File Transmission Information / Data Status
+#TYPE - Definition of Data Types
+#UNIT - Definition of Units
 -> Speciific to AGS
 
 
