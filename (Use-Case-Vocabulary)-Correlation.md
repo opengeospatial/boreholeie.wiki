@@ -5,8 +5,9 @@ Establishing the utilisation of borehole information within geoscientific infras
 
 ## Concept/Feature: Borehole
 ### Definition
+Same as in Use Case 1
 ### Properties/Attributes
-#### TBD
+Same as in Use Case 1
 
 ## Concept/Feature: Borehole Log
 ### Definition
