@@ -79,6 +79,37 @@ These are concepts that support the use and generation of the AGS Format but doe
 ## Water Strike - In-situ 
 ### Definition
 "
+## Dynamic Cone Penetrometer tests
+### Definition
+"
+
+## Dynamic Probe tests
+### Definition
+"
+
+## Drilling Flush Details
+### Definition
+"
+
+## Density tests
+### Definition
+"
+
+## Permeability tests
+### Definition
+"
+
+## Redox tests
+### Definition
+"
+
+## Resistivity tests
+### Definition
+"
+
+## Soakaway tests
+### Definition
+"
 
 # Associated Observations & Measurements on sample
 ### Definition
@@ -109,3 +140,5 @@ These are concepts that support the use and generation of the AGS Format but doe
 ## Particle Size Tests - Sample
 ### Definition
 "Uniaxial and triaxial strength tests
+
+
