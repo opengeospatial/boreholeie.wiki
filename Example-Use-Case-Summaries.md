@@ -173,6 +173,8 @@ Result is a downhole log
 Requirement towards the IE :
 - spectral reflectance logs. Quite dense data
 
+[Use case 13 vocabulary](https://github.com/opengeospatial/boreholeie/wiki/(Use-Case-Vocabulary)-Analysis-on-core-&-result-positionning-down-the-hole)
+
 ## 14/ Serving shapshot(s) from drill site (uncurated) database for off-site science decision support
 Who: Henning Lorenz (UU)
 
