@@ -2,6 +2,7 @@
 Borehole logs can be: 
 - about multiple underground properties, 
 - have different validation status,
+Multiple logs can be assigned/attached to a Borehole
 
 # Terms
 ## Concept/Feature: Log
