@@ -1,11 +1,15 @@
 # Summary
-Context: Establishing the mechanisms (services, registries and repositories) and technologies (encoding, formal representation) that support the maintainance and management of the manifold of resources, terms, concepts and relations between the scientific communities and thus enable seamless integration of any information and interoperability (e.g. correlation of geological maps) across system domain boundaries
+Context: Establishing the mechanisms (services, registries and repositories) and technologies (encoding, formal representation) that support the maintainance and management of the manifold of resources, terms, concepts and relations between the scientific communities and thus enables a seamless integration of any information on the one hand and far-reaching interoperability (e.g. correlation of geological maps) across system domain boundaries on the other hand.
 
 # Terms
 
 ## Concept/Feature: (Semantic) Registry
 ### Definition
 Based on Ontologies and Domain Controlled Vocabularies a Registry supports the seamless exchange of information across system and domain boundaries. A simple example is the RDF/XML-based representation of geological structures (e.g. the basis of the Tertiary) that have been sampled (e.g., drill core analysis) during certain drilling campaigns (e.g., exploration) located in certain areas (e.g., preliminary examinations on mineral deposits) ... an so on. Within such a Registry all kind of resources are maintained and managed on the basis of formal statements about their context and relationsships. According statements are available for example via the Resource Description Framework (RDF). Access to all information should be available only via services on the basis of Representational State Transfer (REST) concept.
+
+### Properties/Attributes
+#### Interopability
+From Wikipedia: "Interoperability is a characteristic of a product or system, whose interfaces are completely understood, to work with other products or systems, at present or in the future, in either implementation or access, without any restrictions". In the context of exchanging information between different geoscientific domains, interoperability requires at least a common and agreed upon vocabulary. However, an implementation of all facets of the interfaces used (e.g. encoding, information structure, etc. ) is preferable. Currently a great variety of different interfaces makes a true interoperbility nearly impossible, even if only regarding the exchange of borehole related information.
 
 ### Properties/Attributes
 #### REST
