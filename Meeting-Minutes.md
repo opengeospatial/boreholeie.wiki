@@ -3,31 +3,34 @@ G.doc will be used as a live stream to ease note taking during webconf [using th
 
 Main conclusions will be summarized in this wiki
 
-## November 22nd 13:00-14:30 (Paris Time Zone) Telco 9
+## December 03 13:00-14:30 (Paris Time Zone) Telco 9
 ### Connexion details
-https://www4.gotomeeting.com/join/807703765
-
+https://www4.gotomeeting.com/join/183614677
 Use your microphone and speakers (VoIP) - a headset is recommended. Or, call in using your telephone.
-DE: +49 692 5736 7317  
+
+IE: +353 15 360 728  
+DE: +49 691 7489 928  
 AU: +61 2 9087 3604  
 NL: +31 207 941 377  
-US: +1 (646) 749-3129  
+FI: +358 923 17 0568  
 BE: +32 28 93 7018  
 ES: +34 932 75 2004  
 NZ: +64 9 280 6302  
 CA: +1 (647) 497-9391  
 GB: +44 330 221 0088  
-CH: +41 435 5015 61  
-FI: +358 942 72 1060  
+US: +1 (571) 317-3129  
 AT: +43 7 2081 5427  
 FR: +33 170 950 594  
 NO: +47 21 93 37 51  
-SE: +46 775 757 474  
 IT: +39 0 247 92 13 01  
+CH: +41 225 4599 78  
+SE: +46 853 527 836  
 DK: +45 32 72 03 82  
-IE: +353 16 572 651  
-Access Code: 807-703-765  Audio PIN will be displayed upon joining the web session.
+Access Code: 183-614-677  Audio PIN will be displayed upon joining the web session.
 
+## November 22nd 13:00-14:30 (Paris Time Zone) Telco 9
+### Main discussion topics
+* TODO SG : add them from G.Docs live notes
 
 ## November 5th 13:00-14:30 (Paris Time Zone) Telco 8
 ### Main discussion topics
