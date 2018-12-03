@@ -11,5 +11,6 @@ see: https://www.seegrid.csiro.au/wiki/CGIModel/EstimatedPropertyDiscussion
 * allow users to get previous values for properties 
 
 ## Vocabulary
-
-There are no specific vocabulary 
+There are no specific vocabulary.
+-> it sounds more a technological/implementation issue than a modelling one.
+we propose to use existing versioning system to address that
