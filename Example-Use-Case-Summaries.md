@@ -161,6 +161,8 @@ In order to retrieve information from geographically distributed and heterogeneo
 3.	Searching for boreholes with a “final depth” greater than 5000m
 4.      to be continued
 
+[Use case 12 vocabulary](https://github.com/opengeospatial/boreholeie/wiki/(Use-Case-Vocabulary)-Utilisation-of- Semantic-Information)
+
 ## 13/ Analysis on core & result positionning down the hole
 Who : Peter Warren (CSIRO), Mickaël Beaufils (BRGM), Henning Lorenz (UU)
 
