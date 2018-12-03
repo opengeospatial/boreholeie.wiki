@@ -112,21 +112,13 @@ Requirement towards the IE :
 [Use case 11 vocabulary](https://github.com/opengeospatial/boreholeie/wiki/(Use-Case-Vocabulary)-Correlation )
 
 ## 12/ Sharing borehole related vocabularies
-Who : Yan Liu (3GS), Ollie Raymond (GA)
+Who :  Rainer Haener (GFZ), Yan Liu (3GS), Ollie Raymond (GA)
 
-Rainer -> Yan: "Sharing borehole related vocabularies" is a requirement!
-
-Sylvain -> Yan : please refine my words on your use case
-
-Context : Various systems already have vocabularies describing boreholes and associated data. Vocabulary should be understood either as data structure (ontology, UML model,...) and/or codeLists/nomenclature/...
+Context : Various systems already have vocabularies describing boreholes and associated data. Vocabulary should be understood either as data structure (ontology, UML model,...) and/or codeLists/nomenclature/...  Establishing a registry that maintains and manages the manifold of terms, concepts and relations between the scientific communities is important
 
 Requirement towards the IE :
 - the IT formalism applied should support the use case (ontologies, thesaurus) in order to properly map the semantic umbrella produced by the IE to pre-existing vocabularies (provided those are exposed accordingly...). For example, expose the list of GeoSciML vocabularies that relate to boreholes.
 
-## 12/ Utilisation of Semantic Information
-Who: Rainer Haener (GFZ)
-
-Context: Establishing a registry that maintains and manages the manifold of terms, concepts and relations between the scientific communities
 
 ### User Stories and Stakeholder Requirements
 1.	Provision of a knowledge management that supports a scientist in retrieving and processing information from geographically distributed and heterogeneous Borehole Information Systems
