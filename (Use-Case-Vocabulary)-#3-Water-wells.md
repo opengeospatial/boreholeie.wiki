@@ -126,6 +126,12 @@ Pump and recovery, step test, stress test... [Maybe a link to published document
 #### Aquifer transmitivity (fr: transmissivité)
 #### Well efficiency  (fr: Performance du puits)
 
+## Concept/Feature: Water analysis
+### Definition
+All the water analysis done on water sampled at a well : hardness, General Chemistry, Chloride measurements, Recovery, 	Bacterial Analysis, Mineral Analysis...
+
+### Properties/Attributes
+#### Water observation
 
 ## Concept/Feature: Administrative overlay
 ### Definition
