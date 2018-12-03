@@ -4,6 +4,7 @@ Wells (and associated boreholes?) designed to intercept groundwater in an aquife
 *  monitor or investigate groundwater
 
 To clarify: Does this include injection wells? -> https://github.com/opengeospatial/boreholeie/issues/20
+
 To clarify: is a well a borehole / a role / an intersection with the surface ?  -> https://github.com/opengeospatial/boreholeie/issues/xx
 
 
