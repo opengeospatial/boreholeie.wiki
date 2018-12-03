@@ -1,23 +1,29 @@
 # Summary
-Establishing the utilisation of borehole information within geoscientific infrastructures and communities
+Context: Establishing the mechanisms (services, registries and repositories) and technologies (encoding, formal representation) that support the maintainance and management of the manifold of resources, terms, concepts and relations between the scientific communities
 
 # Terms
 
-## Concept/Feature: Borehole
+## Concept/Feature: (Semantic) Registry
 ### Definition
-Same as in Use Case 1
-### Properties/Attributes
-Same as in Use Case 1
-
-## Concept/Feature: Borehole Log
-### Definition
-"Well logging, also known as borehole logging is the practice of making a detailed record (a well log) of the geologic formations penetrated by a borehole. The log may be based either on visual inspection of samples brought to the surface (geological logs) or on physical measurements made by instruments lowered into the hole(geophysical logs). Some types of geophysical well logs can be done during any phase of a well's history: drilling, completing, producing, or abandoning. Well logging is performed in boreholes drilled for the oil and gas, groundwater, mineral and geothermal exploration, as well as part of environmental and geotechnical studies.", (Wikipedia)
+Based on Ontologies and Domain Controlled Vocabularies a Registry supports the seamless exchange of information across system and domain boundaries. A simple example is the RDF/XML-based representation of geological structures (e.g. the basis of the Tertiary) that have been sampled (e.g., drill core analysis) during certain drilling campaigns (e.g., exploration) located in certain areas (e.g., preliminary examinations on mineral deposits) ... an so on. This 
 
 ### Properties/Attributes
-#### Lithology
-tbd
-#### Litho-Stratigraphy
-tbd
-#### Chrono-Stratigraphy
-tbd
+TBD
+
+## Concept/Feature: Ontology
+### Definition
+In computer science and information science, an ontology encompasses a representation, formal naming, and definition of the categories, properties, and relations between the concepts, data, and entities that substantiate one, many, or all domains. (Wikipedia)
+
+### Properties/Attributes
+#### NN
+TBD
+
+## Concept/Feature: Domain Controlled Vocabulary
+### Definition
+TBD
+
+### Properties/Attributes
+#### NN
+TBD
+
 
