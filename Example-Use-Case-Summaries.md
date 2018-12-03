@@ -100,20 +100,6 @@ Requirement towards the IE :
 
 [Use case 8 vocabulary](https://github.com/opengeospatial/boreholeie/wiki/(Use-Case-Vocabulary)-borehole-vCard)
 
-## 9/ Delivery of petroleum well header data and downhole log data from Geoscience Australia and the Australian National Offshore Petroleum Information System (www.ga.gov.au/nopims)
-Who : Ollie (GA), Jean-François (Energistics)
-- Compare NOPIMS and GA data models to Energistics and EPOS models to identify issues of any missing elements or modelling differences. Suggest amendments to EPOS conceptual model where required.
-- Develop database mappings for NOPTA and GA to construct web services of their borehole data using an agreed model developed in the IE.
-
-## 10/ Historical/non-structured data extraction
-Who : Yan Liu (3GS)
-
-Sylvain -> Yan : please refine my words on your use case
-Context : extract content from reports (ex : pdf). Apply techniques such as natural language processing to extract knowledge and enrich the corresponding borehole(s?) representation in databases.
-
-Requirement towards the IE :
-- the IT formalism to describe the Borehole model applied should support the use case (ontologies, thesaurus)
-- /!\ the natural language processing exercise itself is out of scope for the IE /!\
 
 ## 11/ Testing 3D/4D geologic model coherence
 Who : Yan Liu (3GS), Josh Lieberman (OGC), Rainer Haener (GFZ)
