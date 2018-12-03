@@ -102,6 +102,16 @@ A measure of the volume of groundwater that can be extracted from the bore, in r
 #### Method of determining
 Could link to a pump test
 
+## Concept/Feature: Various water levels
+### Definition
+Various types of water level are measured
+- Strike Water : the water level you observed when you drill the hole 
+- Rest Water Level : when you come back on the field after it rests a bit.
+- Pump Test : is another water level (but under human control)
+
+### Properties/Attributes
+#### Method, Result,..
+
 ## Concept/Feature: Pump test (fr: test de pompage)
 ### Definition
 A test of the constructed well to determine properties of the well and aquifer when the well is in operation. [There is a lot to cover in a pump test and a lot of variation in how it is performed and analysed. I think we need to make a decision on scope here. What is practical to include in the IE?]
@@ -138,3 +148,4 @@ When was/is/will the permit be in effect.
 Who issued this permit
 #### Permit purpose
 Mine dewatering, irrigation, salt water interception ...
+
