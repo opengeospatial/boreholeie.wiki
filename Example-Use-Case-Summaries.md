@@ -34,6 +34,9 @@ Requirement towards the IE :
 - a log = an observation
 - an observation workflow
 
+[Use case 2 vocabulary](https://github.com/opengeospatial/boreholeie/wiki/(Use-Case-Vocabulary)-raw-to-validated-log )
+
+
 ## 3/ Water well
 Who : Sylvain (BRGM), Martin Nayembil (BGS), John Sharples (BoM), Eric Boisvert (GSC)
 
