@@ -14,12 +14,16 @@ Same as in Use Case 1
 "Well logging, also known as borehole logging is the practice of making a detailed record (a well log) of the geologic formations penetrated by a borehole. The log may be based either on visual inspection of samples brought to the surface (geological logs) or on physical measurements made by instruments lowered into the hole(geophysical logs). Some types of geophysical well logs can be done during any phase of a well's history: drilling, completing, producing, or abandoning. Well logging is performed in boreholes drilled for the oil and gas, groundwater, mineral and geothermal exploration, as well as part of environmental and geotechnical studies.", (Wikipedia)
 
 ### Properties/Attributes
+
+#### Geological Unit
+A geological unit is a classification of a sample (e.g., interval of a core, rock sample) based on for example geophysical measurements or age determinaton
+
 #### Lithology
-tbd
+"The lithology of a rock unit is a description of its physical characteristics visible at outcrop, in hand or core samples" (Wikipedia)
 #### Litho-Stratigraphy
-tbd
+Assigns a lithology to an Observation like for example a Category Observation. 
 #### Chrono-Stratigraphy
-tbd
+Assigns a temporal classification to an Observation like for example a Category Observation. 
 
 ## Concept/Feature: Geological Structure
 ### Definition
