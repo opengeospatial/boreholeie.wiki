@@ -23,7 +23,7 @@ A geological unit is a classification of a sample (e.g., interval of a core, roc
 #### Litho-Stratigraphy
 Assigns a lithology to an Observation like for example a Category Observation. 
 #### Chrono-Stratigraphy
-Assigns a temporal classification to an Observation like for example a Category Observation. 
+Assigns a temporal classification to an Observation like for example a Category Observation. An interval (sequence of geological strata) can be for example identified as belonginmg to the Permian. 
 
 ## Concept/Feature: Geological Structure
 ### Definition
@@ -33,7 +33,7 @@ Assigns a temporal classification to an Observation like for example a Category 
 
 An example is a geological horizon like "The Cretaceous–Paleogene (K–Pg) boundary, formerly known as the Cretaceous–Tertiary (K-T) boundary, a geological signature, usually a thin band of rock", (Wikipedia).
 
-Borehole Logs can be used to verify or adapt existing 3D-Models of a specific structure.
+Borehole Logs can be used to verify or adapt existing 3D-Models of a specific structure. If for example a significant amount of Iridium is measured in a geophysical log at certain depth interval, the according unit can be identified as belonging to a geological horizon, which in turn has been observed (modelled) as a geological structure and classified (categorized) as K-T boundary. If the depth information of the both samples differ from each other the model can be adapted according to the depth information from the borehole log.
 
 ## Concept/Feature: Digital Model
 ### Definition
