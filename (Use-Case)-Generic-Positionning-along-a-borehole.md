@@ -47,8 +47,8 @@ https://en.wikipedia.org/wiki/Depth_in_a_well
 
 ### True vertical depth (TVD) (fr: Profondeur verticale réelle)
 
-True elevation of a point along the borehole trajectory with reference to a datum
-https://en.wikipedia.org/wiki/Depth_in_a_well
+measurement of a straight line perpendicularly downwards from a horizontal plane.
+https://en.wikipedia.org/wiki/True_vertical_depth
 
 ### Depth (Profondeur)
 
