@@ -17,6 +17,7 @@ Main conclusions will be summarized in this wiki
 6, 11, 12, 14
 
 ### Main homeworks
+* All : take a look at Use Cases vocab for UC: 6, 11, 12, 14
 
 
 ## November 22nd 13:00-14:30 (Paris Time Zone) Telco 9
