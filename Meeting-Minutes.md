@@ -3,30 +3,21 @@ G.doc will be used as a live stream to ease note taking during webconf [using th
 
 Main conclusions will be summarized in this wiki
 
-## December 03 13:00-14:30 (Paris Time Zone) Telco 9
+## January 2019 10 13:00-14:30 (Paris Time Zone) Telco 11
 ### Connexion details
-https://www4.gotomeeting.com/join/183614677
-Use your microphone and speakers (VoIP) - a headset is recommended. Or, call in using your telephone.
 
-IE: +353 15 360 728  
-DE: +49 691 7489 928  
-AU: +61 2 9087 3604  
-NL: +31 207 941 377  
-FI: +358 923 17 0568  
-BE: +32 28 93 7018  
-ES: +34 932 75 2004  
-NZ: +64 9 280 6302  
-CA: +1 (647) 497-9391  
-GB: +44 330 221 0088  
-US: +1 (571) 317-3129  
-AT: +43 7 2081 5427  
-FR: +33 170 950 594  
-NO: +47 21 93 37 51  
-IT: +39 0 247 92 13 01  
-CH: +41 225 4599 78  
-SE: +46 853 527 836  
-DK: +45 32 72 03 82  
-Access Code: 183-614-677  Audio PIN will be displayed upon joining the web session.
+## December 03 13:00-14:30 (Paris Time Zone) Telco 10
+### Main discussion topics
+* Detailed discussion on Use Cases : 1, 3, 12 
+* Newly retired Use Cases: 9, 10
+* Use Case vocabulary status
+* * Use case fully reviewed (vocab page) so far
+1, 2, 3, 5, 7, 8, 13
+* * Use Case which vocab review need to be finalized
+6, 11, 12, 14
+
+### Main homeworks
+
 
 ## November 22nd 13:00-14:30 (Paris Time Zone) Telco 9
 ### Main discussion topics
