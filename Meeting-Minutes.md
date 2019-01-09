@@ -5,6 +5,28 @@ Main conclusions will be summarized in this wiki
 
 ## January 2019 10 13:00-14:30 (Paris Time Zone) Telco 11
 ### Connexion details
+https://www4.gotomeeting.com/join/591974413
+
+Use your microphone and speakers (VoIP) - a headset is recommended. Or, call in using your telephone.
+IE: +353 15 360 728  
+DE: +49 692 5736 7317  
+AU: +61 2 9087 3604  
+NL: +31 207 941 377  
+FI: +358 923 17 0568  
+GB: +44 20 3713 5028  
+BE: +32 28 93 7018  
+ES: +34 932 75 2004  
+NZ: +64 9 280 6302  
+AT: +43 1 2060 92967  
+CA: +1 (647) 497-9391  
+US: +1 (571) 317-3129  
+FR: +33 170 950 594  
+NO: +47 21 93 37 51  
+IT: +39 0 247 92 13 01  
+CH: +41 225 4599 78  
+SE: +46 853 527 836  
+DK: +45 32 72 03 82  
+Access Code: 591-974-413  Audio PIN will be displayed upon joining the web session.
 
 ## December 03 13:00-14:30 (Paris Time Zone) Telco 10
 ### Main discussion topics
