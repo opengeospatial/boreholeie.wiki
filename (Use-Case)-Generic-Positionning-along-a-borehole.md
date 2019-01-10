@@ -57,10 +57,9 @@ Vertical (or "parallel to gravity line") distance from a datum.
 Note: depth from Ellipsoid if normally called "Elevation" (fr: Altitude ?)
 Note: depth is often expressed using a positive number downward, while elevation is upward
 
-### Interval (fr: Interval)
+### Interval (fr: Intervalle)
 
-Linear section of a trajectory , bounded by a start depth and a end depth.
-//TODO:EB more description
+Linear section of a trajectory , bounded by a start depth and a end depth.  Intervals are arbitrary subdivision of a trajectory that may or may not correspond to discontinuities in the bored material or drilling operations.  Intervals can be overlap if they are created to group different phenomenons along the trajectories.
 
 
 ### Borehole origin
