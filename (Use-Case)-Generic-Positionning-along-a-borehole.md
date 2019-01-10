@@ -50,12 +50,18 @@ https://en.wikipedia.org/wiki/Depth_in_a_well
 measurement of a straight line perpendicularly downwards from a horizontal plane.
 https://en.wikipedia.org/wiki/True_vertical_depth
 
-### Depth (Profondeur)
+### Depth (fr: Profondeur)
 
 Vertical (or "parallel to gravity line") distance from a datum.  
 
 Note: depth from Ellipsoid if normally called "Elevation" (fr: Altitude ?)
 Note: depth is often expressed using a positive number downward, while elevation is upward
+
+### Interval (fr: Interval)
+
+Linear section of a trajectory , bounded by a start depth and a end depth.
+//TODO:EB more description
+
 
 ### Borehole origin
 
