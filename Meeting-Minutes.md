@@ -4,6 +4,7 @@ G.doc will be used as a live stream to ease note taking during webconf [using th
 Main conclusions will be summarized in this wiki
 
 ## January 31st 13-14:30 (Paris time zone) Telco 12
+### Connexion details to come
 
 ## January 2019 10 13:00-14:30 (Paris Time Zone) Telco 11
 ### Connexion details
