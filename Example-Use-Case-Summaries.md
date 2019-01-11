@@ -138,10 +138,14 @@ Requirement towards the IE :
 
 [Use case 13 vocabulary](https://github.com/opengeospatial/boreholeie/wiki/(Use-Case-Vocabulary)-Analysis-on-core-&-result-positionning-down-the-hole)
 
-## 14/ Serving shapshot(s) from drill site (uncurated) database for off-site science decision support
+## 14/ Serving the present status of the (uncurated) drill site database for off-site science support.
+Revised from "Serving shapshot(s) from drill site (uncurated) database for off-site science decision support"
 Who: Henning Lorenz (UU)
 
-Context: Decision making support exists in commercial drilling management software and is often focussed on the technical drilling parameters. This use case explores in how far the model (eposb) chosen by the BoreholeIE is suitable for near-real time provision of scientific information from the drill site to the scientific manager (PI, or responsible geologist at ore exploration drillings) in order to provide sufficient information and support for off-site decision making and required control of the latter.
+Reason for revision: Managing versions, as it was required by the original formulation of the use case, is a wider problem beyond the borehole standard. In the revised version, time-stamping by the webservice (e.g. WFS) will be sufficient to identify the origin of the data; renewed access to a certain version is not part of the concept.
+
+Context: Decision making support exists in commercial drilling management software and is often focussed on the technical drilling parameters. This use case explores in how far the model (eposb) chosen by the BoreholeIE is suitable for providing that latest (revised from "for near-real time provision of") scientific information from the drill site to the scientific manager (PI, or responsible geologist at ore exploration drillings) in order to provide sufficient information and support for off-site decision making and required control of the latter.
+
 Basic requirements: A drilling (project) that has basic to advanced on-site documentation (core or cutting description, sampling, preliminary downhole logging data, etc.) that is stored in a data base; basic drilling information is stored in a data base; internet connection at the drill site.
 
 Requirement towards the IE:
@@ -150,6 +154,6 @@ Requirement towards the IE:
 - Check whether relevant ontologies and vocabularies can be integrated in a quick and easy way in the initial data collection (avoid classification and translation of data base content to the model) => see also use case #12
 - Explore how the information can be digested in a proper way by the end user (starting from, e.g. QGIS App-Schema plugin, and discuss potential specific solutions)
 - ? more to be defined
-- how to time stamp everything and roll-back to a previous version of the instance
+- ~~how to time stamp everything and roll-back to a previous version of the instance~~
 
 [Use case 14 vocabulary](./(Use-Case-Vocabulary)-Off-site-science-support)
