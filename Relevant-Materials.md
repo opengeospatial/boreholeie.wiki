@@ -13,7 +13,7 @@ and when mapped from conceptual to O&M for instance this becomes
 
 [Schema](https://forge.brgm.fr/svnrepository/epos/trunk/schemas/eposb/epos-borehole.xsd)
 
-[Example instance](https://forge.brgm.fr/svnrepository/epos/trunk/instances/UU_SE_xsd_v0.9.4/)
+[Example instance](https://forge.brgm.fr/svnrepository/epos/trunk/instances/UU_SE_xsd_v0.9.5/)
 
 
 # AGS
