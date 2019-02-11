@@ -33,7 +33,7 @@ Access Code: 195-664-453  Audio PIN will be displayed upon joining the web sessi
 ### Main discussion topics
 * TODO SG : add them from G.Docs live notes
 ### Main homeworks
-* SG : consolidate all elements from UseCase into a single page
+* SG : consolidate all elements from Use Cases into a single page
 
 ## December 03 13:00-14:30 (Paris Time Zone) Telco 10
 ### Main discussion topics
