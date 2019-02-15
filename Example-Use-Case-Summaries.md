@@ -157,12 +157,10 @@ Requirement towards the IE:
 - ~~how to time stamp everything and roll-back to a previous version of the instance~~
 
 ## 15/ Oil & gas Well / Borehole description
-
-[Use case 15 vocabulary](https://github.com/opengeospatial/boreholeie/wiki/(Use-Case-Vocabulary)-%2315-oil-gas-well-borehole)
-
-Use Case template (please copy/paste/refine this below).
 Who : Jay Hollingsworth, Jean-François Rainaud
 
 Context : Generic sentence
 
 Requirement towards the IE : 
+
+[Use case 15 vocabulary](https://github.com/opengeospatial/boreholeie/wiki/(Use-Case-Vocabulary)-%2315-oil-gas-well-borehole)
