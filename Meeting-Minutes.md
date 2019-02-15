@@ -5,6 +5,7 @@ Main conclusions will be summarized in this wiki
 
 ## March 1st 13-14:30 (Paris time zone) Telco 13 
 ### Connexion details to come
+https://portal.opengeospatial.org/?m=calendar&a=view&event_category=&event_id=58479
 
 ## Rescheduled February 15th 13-14:30 (Paris time zone) Telco 12
 ### Main discussion topics
