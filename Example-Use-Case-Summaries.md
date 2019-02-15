@@ -156,6 +156,8 @@ Requirement towards the IE:
 - ? more to be defined
 - ~~how to time stamp everything and roll-back to a previous version of the instance~~
 
+[Use case 14 vocabulary](./(Use-Case-Vocabulary)-Off-site-science-support)
+
 ## 16/ Oil & gas Well / Borehole description
 Who : Jay Hollingsworth, Jean-François Rainaud
 
