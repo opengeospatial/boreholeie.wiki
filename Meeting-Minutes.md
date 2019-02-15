@@ -9,7 +9,8 @@ https://portal.opengeospatial.org/?m=calendar&a=view&event_category=&event_id=58
 
 ## Rescheduled February 15th 13-14:30 (Paris time zone) Telco 12
 ### Main discussion topics
-* Use Cases : new 'Oil & Gas' 16
+* Use Cases : new one ['Oil & Gas' 16](https://github.com/opengeospatial/boreholeie/wiki/Example-Use-Case-Summaries#16-oil--gas-well--borehole-description)
+
 * Consolidating vocab
 * * point of truth : the xslx document
 * * when missing definition, check in EPOS conceptual model if the one there is ok (https://github.com/opengeospatial/boreholeie/wiki/Relevant-Materials) if not put some def in the xslx doc (if need be -> GitHub issue)
