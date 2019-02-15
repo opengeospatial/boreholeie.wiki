@@ -5,6 +5,8 @@ Main conclusions will be summarized in this wiki
 
 ## March 1st 13-14:30 (Paris time zone) Telco 13 
 ### Connexion details to come
+
+## Rescheduled February 15th 13-14:30 (Paris time zone) Telco 12
 ### Main discussion topics
 * Use Cases : new 'Oil & Gas' 15
 * Consolidating vocab
