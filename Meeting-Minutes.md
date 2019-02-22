@@ -3,9 +3,9 @@ G.doc will be used as a live stream to ease note taking during webconf [using th
 
 Main conclusions will be summarized in this wiki
 
-## March 1st 13-14:30 (Paris time zone) Telco 13 
+## rescheduled to February 26th 9:30-11 (Paris time zone) Telco13
 ### Connexion details to come
-https://portal.opengeospatial.org/?m=calendar&a=view&event_category=&event_id=58479
+https://portal.opengeospatial.org/index.php?m=calendar&a=view&event_category=&event_id=58550
 
 ## Rescheduled February 15th 13-14:30 (Paris time zone) Telco 12
 ### Main discussion topics
