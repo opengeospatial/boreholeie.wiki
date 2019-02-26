@@ -8,7 +8,7 @@ Main conclusions will be summarized in this wiki
 
 ## Rescheduled to February 26th 9:30-11 (Paris time zone) Telco13
 ### Main discussion topics
-* Update on BoreholeIE status for the case new comers
+* Update on BoreholeIE status for people in the room in Singapore
 * Data modelling work postponed to next meeting with more people from the group
 
 ## Rescheduled February 15th 13-14:30 (Paris time zone) Telco 12
