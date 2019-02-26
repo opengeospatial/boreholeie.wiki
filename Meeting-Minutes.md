@@ -3,30 +3,13 @@ G.doc will be used as a live stream to ease note taking during webconf [using th
 
 Main conclusions will be summarized in this wiki
 
-## rescheduled to February 26th 9:30-11 (Paris time zone) Telco13
-### Connexion details
-https://www4.gotomeeting.com/join/802145421
+## March 5th 9:30-11 (Paris time zone) Telco14 13:30-15:00 (Paris time zone) Telco 14
+### Connexion details to come
 
-Use your microphone and speakers (VoIP) - a headset is recommended. Or, call in using your telephone.
-NZ: +64 9 282 9510  
-AU: +61 2 8355 1038  
-IT: +39 0 230 57 81 80  
-IE: +353 15 360 756  
-NO: +47 21 93 37 37  
-AT: +43 7 2081 5337  
-CH: +41 225 4599 60  
-SE: +46 853 527 818  
-FR: +33 187 210 241  
-DK: +45 43 31 47 79  
-DE: +49 692 5736 7300  
-US: +1 (669) 224-3318  
-GB: +44 330 221 0097  
-ES: +34 932 75 1230  
-NL: +31 207 941 375  
-BE: +32 28 93 7002  
-CA: +1 (647) 497-9373  
-FI: +358 923 17 0556  
-Access Code: 802-145-421  Audio PIN will be displayed upon joining the web session.  
+## Rescheduled to February 26th 9:30-11 (Paris time zone) Telco13
+### Main discussion topics
+* Update on BoreholeIE status for the case new comers
+* Data modelling work postponed to next meeting with more people from the group
 
 ## Rescheduled February 15th 13-14:30 (Paris time zone) Telco 12
 ### Main discussion topics
