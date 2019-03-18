@@ -6,7 +6,7 @@
 [Retired Use Cases](https://github.com/opengeospatial/boreholeie/wiki/Retired-Use-Cases)
 
 ### Reference Models
-TBD
+[OGC Borehole IE - BhML](https://github.com/opengeospatial/boreholeie/wiki/BhML)
 
 
 ### Reference Materials
