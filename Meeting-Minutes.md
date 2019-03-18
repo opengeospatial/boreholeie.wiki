@@ -29,8 +29,11 @@ DK: +45 32 72 03 82
 Access Code: 191-287-581  Audio PIN will be displayed upon joining the web session. 
 
 ## March 5th 9:30-11 (Paris time zone) Telco14 13:30-15:00 (Paris time zone) Telco 14
-### Main discussion topics : TODO SG from g.docs
-### Main homeworks : TODO SG from g.docs
+### Main discussion topics : 
+TODO SG from g.docs
+
+### Main homeworks : 
+TODO SG from g.docs
 
 ## Rescheduled to February 26th 9:30-11 (Paris time zone) Telco13
 ### Main discussion topics
