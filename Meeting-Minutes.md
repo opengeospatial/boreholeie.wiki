@@ -9,12 +9,12 @@ Main conclusions will be summarized in this wiki
 ## March 19th 13:00-14:30 (Paris time zone) Telco 15
 ### Main discussion topics : 
 * BhML rev:6 model discussion
-** Lots of clarification with regards to scoping and also what could be reused from other specs (ex : ResqML)
+* * Lots of clarification with regards to scoping and also what could be reused from other specs (ex : ResqML)
 
 ### Main homeworks : 
-** SG : continue structuring the 'BoreholeIE_consolidated_vocab' and grouping elements to be modelled by big categories
-** JF/SG : finalise UC 16 ( Growing Objects) et 17 ( Blocked Wells) 
-** all : continue contribution to 'BoreholeIE_consolidated_vocab' 
+* SG : continue structuring the 'BoreholeIE_consolidated_vocab' and grouping elements to be modelled by big categories
+* JF/SG : finalise UC 16 ( Growing Objects) et 17 ( Blocked Wells) 
+* all : continue contribution to 'BoreholeIE_consolidated_vocab' 
 
 ## March 5th 9:30-11 (Paris time zone) Telco14 13:30-15:00 (Paris time zone) Telco 14
 ### Main discussion topics : 
