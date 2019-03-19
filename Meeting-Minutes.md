@@ -3,30 +3,18 @@ G.doc will be used as a live stream to ease note taking during webconf [using th
 
 Main conclusions will be summarized in this wiki
 
-## March 19th 13:00-14:30 (Paris time zone) Telco 15
-### Connexion details 
-https://www4.gotomeeting.com/join/191287581
-Use your microphone and speakers (VoIP) - a headset is recommended. Or, call in using your telephone.
+## April 2nd 13:00-14:30 (Paris time zone) Telco 16
+### Connexion details to come
 
-IE: +353 15 360 728  
-DE: +49 692 5736 7317  
-AU: +61 2 9087 3604  
-NL: +31 207 941 377  
-US: +1 (646) 749-3129  
-FI: +358 923 17 0568  
-BE: +32 28 93 7018  
-ES: +34 932 75 2004  
-NZ: +64 9 280 6302  
-CA: +1 (647) 497-9391  
-GB: +44 330 221 0088  
-AT: +43 7 2081 5427  
-FR: +33 170 950 594  
-NO: +47 21 93 37 51 
-SE: +46 775 757 474  
-IT: +39 0 247 92 13 01  
-CH: +41 225 4599 78  
-DK: +45 32 72 03 82  
-Access Code: 191-287-581  Audio PIN will be displayed upon joining the web session. 
+## March 19th 13:00-14:30 (Paris time zone) Telco 15
+### Main discussion topics : 
+* BhML rev:6 model discussion
+** Lots of clarification with regards to scoping and also what could be reused from other specs (ex : ResqML)
+
+### Main homeworks : 
+** SG : continue structuring the 'BoreholeIE_consolidated_vocab' and grouping elements to be modelled by big categories
+** JF/SG : finalise UC 16 ( Growing Objects) et 17 ( Blocked Wells) 
+** all : continue contribution to 'BoreholeIE_consolidated_vocab' 
 
 ## March 5th 9:30-11 (Paris time zone) Telco14 13:30-15:00 (Paris time zone) Telco 14
 ### Main discussion topics : 
