@@ -82,6 +82,7 @@ Who : Eric (NR-CAN), Mickaël (BRGM), Henning Lorenz (UU)
 
 - ability to position features from any domain along a borehole
 - definition of various positioning systems (eg: tropari, absolute, relative, etc.)
+- ResqML approach on wellboreframe is an interesting approach  
 - [Use case 6 vocabulary]((Use-Case)-Generic-Positionning-along-a-borehole)
 
 ## 7/ Representation of temporal information about and/or positioned on a borehole
