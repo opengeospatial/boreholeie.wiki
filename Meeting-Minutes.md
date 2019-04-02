@@ -6,8 +6,7 @@ Main conclusions will be summarized in this wiki
 ## April 16nd 13:00-14:00 (Paris time zone) Telco 17
 ### Connexion details
 https://www4.gotomeeting.com/join/974068741
-
-2. Use your microphone and speakers (VoIP) - a headset is recommended. Or, call in using your telephone.
+Use your microphone and speakers (VoIP) - a headset is recommended. Or, call in using your telephone.
 
 NZ: +64 9 282 9510  
 IT: +39 0 230 57 81 80  
@@ -32,10 +31,18 @@ Access Code: 974-068-741  Audio PIN will be displayed upon joining the web sessi
 
 ## April 2nd 13:00-14:30 (Paris time zone) Telco 16
 ### Main discussion topics : 
-TODO SG from g.docs
+* Use Cases
+* * UseCases 6 and RESQML WellBore Frame
+* * Use Case 16 : WITSML growing object
+* * Use Case 17 : Blocked Wells
+* BhML rev7 : 
+* * updates
+* * main concepts sketch
 
 ### Main homeworks : 
-TODO SG from g.docs
+* Update UC 6, 16 and 17 based on discussions: HL, JFR/SG
+* Share energistics docs and references to web pages : JFR/SG
+* Push the summary sketch to the group : SG
 
 
 ## March 19th 13:00-14:30 (Paris time zone) Telco 15
