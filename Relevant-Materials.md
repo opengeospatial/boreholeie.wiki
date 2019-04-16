@@ -15,6 +15,13 @@ and when mapped from conceptual to O&M for instance this becomes
 
 [Example instance](https://forge.brgm.fr/svnrepository/epos/trunk/instances/UU_SE_xsd_v0.9.5/)
 
+# Energistics
+* RESQML 
+	* presentation (including the wellbore frame approach) : https://github.com/opengeospatial/boreholeie/blob/master/Relevant_material/Energistics/05_01_RESQML_WITSML_13ATCE_Tech_Session_V6-Legg-King.pptx
+	* documentation : https://www.energistics.org/resqml-developers-users/#RESQML_V_2_0 
+
+* WITSML 
+	* Documentation: http://w3.energistics.org/schema/WITSML_v1.4.1.1_Data_Schema_with_Raster_v1.0/witsml_v1.4.1.1_data/doc/witsml_schema_overview.html)
 
 # AGS
 [AGS Data Format](http://www.agsdataformat.com/datatransferv4/intro.php)
