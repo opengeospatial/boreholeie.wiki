@@ -1,5 +1,8 @@
 Dumping ground for potentially relevant materials.
 
+# ISO 19148 
+* a.k.a OGC 10-030: https://portal.opengeospatial.org/files/?artifact_id=37883&version=1
+
 # EPOS EU Research Infrastructure on Solid Earth conceptual and logical model :   
 [HTML Documentation](https://forge.brgm.fr/svnrepository/epos/trunk/Documents/HTML_documentation/index.htm)  
 [Word Documentation](https://forge.brgm.fr/svnrepository/epos/trunk/Documents/BoreholeConceptual%20Model.docx)  
