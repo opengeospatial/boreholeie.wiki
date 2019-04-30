@@ -3,33 +3,25 @@ G.doc will be used as a live stream to ease note taking during webconf [using th
 
 Main conclusions will be summarized in this wiki
 
+## May 14th 13:00-14:00 (Paris time zone) Telco 19
+### Connexion details to come
+
 ## April 30th 13:00-14:00 (Paris time zone) Telco 18
-### Connexion details
-https://www4.gotomeeting.com/join/804973469
-Use your microphone and speakers (VoIP) - a headset is recommended. Or, call in using your telephone.
-
-NZ: +64 9 282 9510  
-IT: +39 0 230 57 81 80  
-NO: +47 21 93 37 37  
-AU: +61 2 9091 7603  
-DK: +45 32 72 03 69  
-AT: +43 7 2081 5337  
-CH: +41 225 4599 60  
-SE: +46 853 527 818  
-FR: +33 187 210 241  
-DE: +49 692 5736 7300  
-IE: +353 15 295 146  
-US: +1 (571) 317-3116  
-FI: +358 942 72 0972  
-ES: +34 932 75 1230  
-NL: +31 207 941 375  
-BE: +32 28 93 7002  
-CA: +1 (647) 497-9373  
-GB: +44 20 3713 5011  
-Access Code: 804-973-469  Audio PIN will be displayed upon joining the web session.
-
 ### Main discussion topics:
 * Wellbore Frame / borehole 'Baseline' (temporary word) pattern
+
+### Main conclusions
+* this pattern is really worth the effort
+* we are aligned with ISO 19148 but won't reuse (import) it but rather mimic it (like in HY_Feature)
+
+### Homework (mainly SG but not only)
+* Refine model based on discussion
+* Add more concrete examples for people to follow
+* Highlight why the positioning down the hole is a cross-UC-UC
+
+### OAB
+* September TC for a presentation of the work
+* Leuven meeting -> TODO SG : add Greg in the loop of email with OGC staff about the 1 day meeting.
 
 ## April 16nd 13:00-14:00 (Paris time zone) Telco 17
 ### Main discussion topics:
