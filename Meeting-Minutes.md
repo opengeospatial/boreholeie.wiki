@@ -28,6 +28,9 @@ CA: +1 (647) 497-9373
 GB: +44 20 3713 5011  
 Access Code: 804-973-469  Audio PIN will be displayed upon joining the web session.
 
+### Main discussion topics:
+* Wellbore Frame / borehole 'Baseline' (temporary word) pattern
+
 ## April 16nd 13:00-14:00 (Paris time zone) Telco 17
 ### Main discussion topics:
 * Wellbore Frame / borehole 'Baseline' (temporary word) pattern
