@@ -3,30 +3,48 @@ G.doc will be used as a live stream to ease note taking during webconf [using th
 
 Main conclusions will be summarized in this wiki
 
-## May 14th 13:00-14:30 (Paris time zone) Telco 19
+## May 28th 13:00-14:30 (Paris time zone) Telco 20
 ### Connexion details
-https://www4.gotomeeting.com/join/645966029
 
+https://www4.gotomeeting.com/join/352760677
 2. Use your microphone and speakers (VoIP) - a headset is recommended. Or, call in using your telephone.
-IT: +39 0 230 57 81 80   
-IE: +353 15 360 756  
-NO: +47 21 93 37 37  
-AU: +61 2 9091 7603  
-DK: +45 32 72 03 69  
-AT: +43 7 2081 5337  
-CH: +41 225 4599 60  
-SE: +46 853 527 818  
-FR: +33 187 210 241  
-NZ: +64 9 913 2226  
-DE: +49 692 5736 7300  
-US: +1 (571) 317-3116  
-ES: +34 932 75 1230  
-NL: +31 202 251 001  
-BE: +32 28 93 7002  
-CA: +1 (647) 497-9373  
-FI: +358 923 17 0556  
-GB: +44 20 3713 5011  
-Access Code: 645-966-029  Audio PIN will be displayed upon joining the web session. 
+
+DE: +49 691 7489 928  
+US: +1 (646) 749-3129  
+NL: +31 202 251 017  
+GB: +44 20 3713 5028  
+BE: +32 28 93 7018  
+ES: +34 932 75 2004  
+NZ: +64 9 280 6302  
+AT: +43 1 2060 92967  
+CA: +1 (647) 497-9391  
+CH: +41 435 5015 61  
+FI: +358 942 72 1060  
+FR: +33 170 950 594  
+NO: +47 21 93 37 51  
+SE: +46 853 527 836  
+DK: +45 32 72 03 82  
+IT: +39 0 230 57 81 42  
+IE: +353 16 572 651  
+AU: +61 2 8355 1050  
+Access Code: 352-760-677  Audio PIN will be displayed upon joining the web session.
+
+
+## May 14th 13:00-14:30 (Paris time zone) Telco 19
+### Main discussion topics:
+* LinearReferencing on Borehole path/trajectory
+
+### Main conclusions
+* the proposed approach (mimicking ISO 19148) is good and seems to match all our use cases
+* pending questions on 
+	* Oil & Gas (fracking) use case with multiple trajectories
+	* how to reference to multiple samples (need to change the model ?)
+
+### Homework (mainly SG but not only)
+* Explain the conceptual model mimicking 19148 figure 4 (vertically)
+* Integrate Mickaël and Sylvain drawings into the GitHub
+* Test against other Use Cases expressed in the IE
+
 
 ## April 30th 13:00-14:00 (Paris time zone) Telco 18
 ### Main discussion topics:
