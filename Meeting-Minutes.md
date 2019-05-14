@@ -36,6 +36,8 @@ Access Code: 352-760-677  Audio PIN will be displayed upon joining the web sessi
 
 ### Main conclusions
 * the proposed approach (mimicking ISO 19148) is good and seems to match all our use cases
+	 * model available on the SVN : [see here](https://github.com/opengeospatial/boreholeie/wiki/BhML)
+	 * HTML documentation available ('Positioning' package) : https://forge.brgm.fr/svnrepository/boreholeie/documentation/index.htm?goto=5
 * pending questions on 
 	* Oil & Gas (fracking) use case with multiple trajectories
 	* how to reference to multiple samples (need to change the model ?)
