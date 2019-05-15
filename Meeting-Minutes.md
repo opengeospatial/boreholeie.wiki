@@ -31,6 +31,7 @@ Access Code: 352-760-677  Audio PIN will be displayed upon joining the web sessi
 
 
 ## May 14th 13:00-14:30 (Paris time zone) Telco 19
+Recording available [here](https://transcripts.gotomeeting.com/?utm_source=transcriptReadyNotification&utm_medium=email#/s/f6053ad15d73a938092ebabd225d534243d5ae23d518f9326fc41bbb7fcb1cda)
 ### Main discussion topics:
 * LinearReferencing on Borehole path/trajectory
 
