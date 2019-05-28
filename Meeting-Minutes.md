@@ -3,32 +3,22 @@ G.doc will be used as a live stream to ease note taking during webconf [using th
 
 Main conclusions will be summarized in this wiki
 
+## June 11th 13:00-14:30 (Paris time zone) Telco 21
+### Connexion details to come
+
 ## May 28th 13:00-14:30 (Paris time zone) Telco 20
-### Connexion details
 
-https://www4.gotomeeting.com/join/352760677
-2. Use your microphone and speakers (VoIP) - a headset is recommended. Or, call in using your telephone.
+### Main discussion topics:
+* LinearReferencing on Borehole path/trajectory take 3
+### Main conclusions
+* the proposed approach (mimicking ISO 19148) is good and seems to match all our use cases. Same conclusion as for TelCo 19 but with different attendees. Which is a good news
+* test against other Use Cases expressed in the IE during the session (ex : recalculation of the trajectory)
+* now that we have the pattern, we may need to adjust semantics to help transfert to our core target user -> the Borehole community. Our core target user is not ISO 19148 specialist so we can adjust the name of the classes and still keep 'mapping' to corresponding classes in 19148 in our classes definitions
 
-DE: +49 691 7489 928  
-US: +1 (646) 749-3129  
-NL: +31 202 251 017  
-GB: +44 20 3713 5028  
-BE: +32 28 93 7018  
-ES: +34 932 75 2004  
-NZ: +64 9 280 6302  
-AT: +43 1 2060 92967  
-CA: +1 (647) 497-9391  
-CH: +41 435 5015 61  
-FI: +358 942 72 1060  
-FR: +33 170 950 594  
-NO: +47 21 93 37 51  
-SE: +46 853 527 836  
-DK: +45 32 72 03 82  
-IT: +39 0 230 57 81 42  
-IE: +353 16 572 651  
-AU: +61 2 8355 1050  
-Access Code: 352-760-677  Audio PIN will be displayed upon joining the web session.
-
+### Homework (mainly SG but not only)
+* add comment on the diagrams (UML and pptx) that we need to find a better term for Event
+* add more examples describing the link from the BoreholeEvent to Borehole ’Features’ described in their own model
+* Test against other Use Cases expressed in the IE
 
 ## May 14th 13:00-14:30 (Paris time zone) Telco 19
 Recording available [here](https://transcripts.gotomeeting.com/?utm_source=transcriptReadyNotification&utm_medium=email#/s/f6053ad15d73a938092ebabd225d534243d5ae23d518f9326fc41bbb7fcb1cda)
