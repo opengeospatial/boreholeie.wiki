@@ -9,7 +9,7 @@ Main conclusions will be summarized in this wiki
 ## May 28th 13:00-14:30 (Paris time zone) Telco 20
 
 ### Main discussion topics:
-* LinearReferencing on Borehole path/trajectory take 3
+* LinearReferencing on Borehole path/trajectory take 4
 ### Main conclusions
 * the proposed approach (mimicking ISO 19148) is good and seems to match all our use cases. Same conclusion as for TelCo 19 but with different attendees. Which is a good news
 * test against other Use Cases expressed in the IE during the session (ex : recalculation of the trajectory)
