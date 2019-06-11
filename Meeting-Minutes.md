@@ -7,6 +7,7 @@ Main conclusions will be summarized in this wiki
 ### Connexion details to come
 
 ## June 11th 13:00-14:30 (Paris time zone) Telco 21
+Recording available [here](https://transcripts.gotomeeting.com/?utm_source=transcriptReadyNotification&utm_medium=email#/s/52aebc4c84a7338e04d37d37dd9c7f1cbfdc357df108f1dbeead92245d246f6d)
 ### Main discussion topics:
 * BhML LinearReferencing pattern testing against use cases (here GWML2 geologylog)
 ### Main conclusions
