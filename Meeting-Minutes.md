@@ -21,7 +21,7 @@ Main conclusions will be summarized in this wiki
 * BoreholeML ? -> Rainer ?
 ### next meetings
 * next webconf June 18th (see above)
-* Leuven TC
+* Leuven TC: being organized by SG with U.Leuven
 
 
 ## May 28th 13:00-14:30 (Paris time zone) Telco 20
