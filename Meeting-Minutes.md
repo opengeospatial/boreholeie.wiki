@@ -10,7 +10,7 @@ GeoInstitute of KU Leuven
   * home of SADL, the Spatial Applications Division of KU Leuven, organiser of the event thanks. 
 * Route
   * https://ees.kuleuven.be/route/route_gi.html 
-  * Example : by Bus Take **bus number 2** , direction "Campus", stay on until the end. The Department of Earth and Environmental Sciences is located in **building E**.
+  * Example : by Bus Take **bus number 2**, **direction "Campus"**, **stay on until the end** (35' bus ride from the train station). The Department of Earth and Environmental Sciences is located in **building E (the dark red bricks, glassed building)**. The welcome booth is on the 1st floor.
 * Address
   * Celestijnenlaan 200E . B-3001 Leuven-Heverlee
 * Here is a Google maps link indicating the main locations for the summit.
