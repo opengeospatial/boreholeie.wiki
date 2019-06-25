@@ -3,8 +3,26 @@ G.doc will be used as a live stream to ease note taking during webconf [using th
 
 Main conclusions will be summarized in this wiki
 
-## June 26th 9:00-17:00 (Paris time zone) telco 23 - Leuven TC
+## June 26th 9:00-17:00 (Paris time zone) telco 23 & physical meeting 1 - Leuven TC
+### Location
+* GeoInstitute of KU Leuven
+GeoInstitute of KU Leuven
+  * home of SADL, the Spatial Applications Division of KU Leuven, organiser of the event thanks. 
+* Route
+  * https://ees.kuleuven.be/route/route_gi.html 
+  * Example : by Bus Take **bus number 2** , direction "Campus", stay on until the end. The Department of Earth and Environmental Sciences is located in **building E**.
+* Address
+  * Celestijnenlaan 200E . B-3001 Leuven-Heverlee
+* Here is a Google maps link indicating the main locations for the summit.
+  * https://drive.google.com/open?id=15V6FKYXxDy38fjBf2dYqwsLMe2jCYB5j&usp=sharing 
+
 ### Connexion details to come
+
+### Agenda
+* main points
+  * Polish ‘Positioning’ package
+  * Discuss Well / Boreholee
+  * ER timeline
 
 ## June 18th 13:00-14:30 (Paris time zone) Telco 22
 Recording available [here](https://transcripts.gotomeeting.com/?utm_source=transcriptReadyNotification&utm_medium=email#/s/220348ba81c4208fb5cbf0b932e4eba2bcc55288adfc9d6999c5d62295e4a053)
