@@ -17,7 +17,30 @@ GeoInstitute of KU Leuven
 * Here is a Google maps link indicating the main locations for the summit.
   * https://drive.google.com/open?id=15V6FKYXxDy38fjBf2dYqwsLMe2jCYB5j&usp=sharing 
 
-### Connexion details to come
+### Connexion details
+https://www4.gotomeeting.com/join/410368693
+Use your microphone and speakers (VoIP) - a headset is recommended. Or, call in using your telephone.
+
+IT: +39 0 230 57 81 80  
+IE: +353 15 360 756  
+NO: +47 21 93 37 37  
+AU: +61 2 9091 7603  
+DE: +49 693 8098 999  
+DK: +45 32 72 03 69  
+AT: +43 7 2081 5337  
+CH: +41 225 4599 60  
+SE: +46 853 527 818  
+FR: +33 187 210 241  
+NZ: +64 9 913 2226  
+US: +1 (571) 317-3116  
+ES: +34 932 75 1230  
+NL: +31 207 941 375  
+BE: +32 28 93 7002  
+CA: +1 (647) 497-9373
+FI: +358 923 17 0556  
+GB: +44 20 3713 5011  
+Access Code: 410-368-693  Audio PIN will be displayed upon joining the web session.  
+
 
 ### Agenda
 * main points
