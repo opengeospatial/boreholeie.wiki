@@ -3,6 +3,32 @@ G.doc will be used as a live stream to ease note taking during webconf [using th
 
 Main conclusions will be summarized in this wiki
 
+## July 9th 13:00-14:30 (Paris time zone) Telco 24
+### connexion details
+https://www4.gotomeeting.com/join/262715917
+
+Use your microphone and speakers (VoIP) - a headset is recommended. Or, call in using your telephone.
+
+NZ: +64 9 282 9510  
+IT: +39 0 230 57 81 80  
+IE: +353 15 360 756  
+NO: +47 21 93 37 37  
+AU: +61 2 9091 7603  
+DK: +45 32 72 03 69  
+AT: +43 7 2081 5337  
+CH: +41 225 4599 60  
+SE: +46 853 527 818  
+FR: +33 187 210 241  
+DE: +49 692 5736 7300  
+US: +1 (571) 317-3116  
+ES: +34 932 75 1230  
+NL: +31 207 941 375  
+BE: +32 28 93 7002  
+CA: +1 (647) 497-9373  
+FI: +358 923 17 0556  
+GB: +44 20 3713 5011  
+Access Code: 262-715-917  Audio PIN will be displayed upon joining the web session.
+
 ## June 26th 9:00-17:00 (Paris time zone) telco 23 & physical meeting 1 - Leuven TC
 ### Location
 * GeoInstitute of KU Leuven
@@ -16,31 +42,6 @@ GeoInstitute of KU Leuven
   * Celestijnenlaan 200E . B-3001 Leuven-Heverlee
 * Here is a Google maps link indicating the main locations for the summit.
   * https://drive.google.com/open?id=15V6FKYXxDy38fjBf2dYqwsLMe2jCYB5j&usp=sharing 
-
-### Connexion details
-https://www4.gotomeeting.com/join/410368693
-Use your microphone and speakers (VoIP) - a headset is recommended. Or, call in using your telephone.
-
-IT: +39 0 230 57 81 80  
-IE: +353 15 360 756  
-NO: +47 21 93 37 37  
-AU: +61 2 9091 7603  
-DE: +49 693 8098 999  
-DK: +45 32 72 03 69  
-AT: +43 7 2081 5337  
-CH: +41 225 4599 60  
-SE: +46 853 527 818  
-FR: +33 187 210 241  
-NZ: +64 9 913 2226  
-US: +1 (571) 317-3116  
-ES: +34 932 75 1230  
-NL: +31 207 941 375  
-BE: +32 28 93 7002  
-CA: +1 (647) 497-9373
-FI: +358 923 17 0556  
-GB: +44 20 3713 5011  
-Access Code: 410-368-693  Audio PIN will be displayed upon joining the web session.  
-
 
 ### Agenda
 * main points
