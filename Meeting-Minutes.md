@@ -3,31 +3,56 @@ G.doc will be used as a live stream to ease note taking during webconf [using th
 
 Main conclusions will be summarized in this wiki
 
-## July 9th 13:00-14:30 (Paris time zone) Telco 24
+## July 22nd 13:00-14:30 (Paris time zone) Telco 25 /!\ it's a Monday /!\
 ### connexion details
-https://www4.gotomeeting.com/join/262715917
+https://www4.gotomeeting.com/join/318470677
 
 Use your microphone and speakers (VoIP) - a headset is recommended. Or, call in using your telephone.
 
-NZ: +64 9 282 9510  
 IT: +39 0 230 57 81 80  
 IE: +353 15 360 756  
 NO: +47 21 93 37 37  
 AU: +61 2 9091 7603  
 DK: +45 32 72 03 69  
-AT: +43 7 2081 5337  
+AT: +43 7 2081 5337    
 CH: +41 225 4599 60  
-SE: +46 853 527 818  
+SE: +46 853 527 818    
 FR: +33 187 210 241  
+NZ: +64 9 913 2226  
 DE: +49 692 5736 7300  
 US: +1 (571) 317-3116  
+FI: +358 942 72 0972  
 ES: +34 932 75 1230  
 NL: +31 207 941 375  
 BE: +32 28 93 7002  
 CA: +1 (647) 497-9373  
-FI: +358 923 17 0556  
 GB: +44 20 3713 5011  
-Access Code: 262-715-917  Audio PIN will be displayed upon joining the web session.
+Access Code: 318-470-677  Audio PIN will be displayed upon joining the web session.  
+
+## July 9th 13:00-14:30 (Paris time zone) Telco 24
+### Main discussion topics:
+* model update from Leuven meeting
+* applying BhML linear referencing pattern (=‘Core’) to well-known use case/standards. 
+* Engineering Report
+
+### Main conclusions
+* model updates from Leuven meeting discussed (see G.Docs for detailed discussion): 
+  * GitHub issues 36, 37, 38, 39, 41
+  * Issues still to be refined: 37, 41, 42, 43 (WellBore -> Borehole)
+* BhML ‘Core’ applied 
+  * RESQML mapping defered to a later meeting, Sylvain to organize a webconf with Jean-François to finalize this
+  * Borehole ML : take 1 presented by Rainer. In a take 2, Rainer will map ‘nrw_dabo18018-SWE.adoc’ and ‘nrw_dabo18018-BML4.1.adoc’ to BhML model (ideas already in the G.Doc)
+* Engineering Report
+  * This G.Doc will be used (thanks Eric): https://docs.google.com/document/d/13macXCfkbr2jI3AGX04cL4yg4VhMdyILPapXCebc40E/edit?usp=sharing
+
+### Homework
+* update BhML 'Core' -> Sylvain
+* update instances : Sylvain, Eric, Rainer, ?Jean-François?
+* start populating ER draft -> Sylvain, Eric, all
+
+### next meetings
+* next webconf Monday July 22nd 13:00 -> 14:30 (Paris Time Zone)
+
 
 ## June 26th 9:00-17:00 (Paris time zone) telco 23 & physical meeting 1 - Leuven TC
 ### Location
@@ -57,7 +82,7 @@ Recording available [here](https://transcripts.gotomeeting.com/?utm_source=trans
 * adjustments to the model (see G.Docs), example validates the pattern we defined
 * need more tests against existing use case / standards -> Homework !
 ### Homework
-* GeoTechnics -> z series/trajectory / diagraphy-> Mickaël
+* update instances : GeoTechnics -> z series/trajectory / diagraphy-> Mickaël
 * Energistics WellBoreFrame -> Jean-François 
 ### next meetings
 * next webconf June 26th (see above) during Leuven TC meeting
