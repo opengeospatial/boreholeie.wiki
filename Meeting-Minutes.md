@@ -3,31 +3,51 @@ G.doc will be used as a live stream to ease note taking during webconf [using th
 
 Main conclusions will be summarized in this wiki
 
-## July 22nd 13:00-14:30 (Paris time zone) Telco 25 /!\ it's a Monday /!\
+## July 29nd 13:00-14:30 (Paris time zone) Telco 26 /!\ it's also a Monday /!\
 ### connexion details
-https://www4.gotomeeting.com/join/318470677
+
+https://www4.gotomeeting.com/join/264912101
 
 Use your microphone and speakers (VoIP) - a headset is recommended. Or, call in using your telephone.
 
+NZ: +64 9 282 9510  
 IT: +39 0 230 57 81 80  
-IE: +353 15 360 756  
 NO: +47 21 93 37 37  
 AU: +61 2 9091 7603  
+DE: +49 693 8098 999  
 DK: +45 32 72 03 69  
-AT: +43 7 2081 5337    
+AT: +43 7 2081 5337  
 CH: +41 225 4599 60  
-SE: +46 853 527 818    
+SE: +46 853 527 818  
 FR: +33 187 210 241  
-NZ: +64 9 913 2226  
-DE: +49 692 5736 7300  
+IE: +353 15 295 146  
 US: +1 (571) 317-3116  
-FI: +358 942 72 0972  
 ES: +34 932 75 1230  
 NL: +31 207 941 375  
 BE: +32 28 93 7002  
 CA: +1 (647) 497-9373  
+FI: +358 923 17 0556  
 GB: +44 20 3713 5011  
-Access Code: 318-470-677  Audio PIN will be displayed upon joining the web session.  
+Access Code: 264-912-101  Audio PIN will be displayed upon joining the web session.
+
+## July 22nd 13:00-14:30 (Paris time zone) Telco 25 /!\ it's a Monday /!\
+### Main discussion topics:
+* applying BhML linear referencing pattern (=‘Core’) to well-known use case/standards -> BoreholeML take2
+### Main conclusions
+* BhML ‘Core’ applied to BoreholeML -> slight adjustments but fits perfectly well
+* Updates to the model
+  * rename <bhml:boreholeEventCollectionMember>  into <bhml:collectionMember> otherwise it’s really a mouthfull
+  * soften 'Feature' : 
+    * ‘GFI_Feature’ -> ‘Any’ to streamline connexion to other standards (non GML)
+    * ‘locatedFeature’ -> ‘locatedMember’ for consistency with the new <bhml:collectionMember> term and the approach in GML "gml:member" (see I.2.7 in GML 3.2.1
+
+### Homework
+* update BhML 'Core' -> Sylvain
+* update instances : Sylvain, Eric, Rainer, ?Jean-François?
+* start populating ER draft -> Sylvain, Eric, all
+
+### Next webconf
+* Monday July 29nd 13:00 -> 14:30 (Paris Time Zone)
 
 ## July 9th 13:00-14:30 (Paris time zone) Telco 24
 ### Main discussion topics:
