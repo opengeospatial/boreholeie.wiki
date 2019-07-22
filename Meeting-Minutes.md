@@ -42,7 +42,17 @@ Access Code: 264-912-101  Audio PIN will be displayed upon joining the web sessi
   * rename <bhml:boreholeEventCollectionMember>  into <bhml:collectionMember> otherwise it’s really a mouthfull
   * soften 'Feature' : 
     * ‘GFI_Feature’ -> ‘Any’ to streamline connexion to other standards (non GML)
-    * ‘locatedFeature’ -> ‘locatedMember’ for consistency with the new <bhml:collectionMember> term and the approach in GML "gml:member" (see I.2.7 in GML 3.2.1
+    * ‘locatedFeature’ -> ‘locatedMember’ for consistency with the new <bhml:collectionMember> term and the approach in GML "gml:member" (see I.2.7 in GML 3.2.1)
+* Instances example clarification
+    * ‘NoDependency’
+      * BhML schema compliant then inserting content from another spec (locatedMember:‘Any’)
+    * ‘WithDependency’ 
+      * Embedding BhML specified content in instance compliant with another spec.
+      * => external schema needs a dependency (subtype) to BhML
+    * ‘Loosely coupled’
+      * SWE : compact or no
+    * ‘Mapping’
+      *  Question: is that what Jean-François’ examples are about ?
 
 ### Homework
 * update BhML 'Core' -> Sylvain
