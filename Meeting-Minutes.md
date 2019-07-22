@@ -56,6 +56,7 @@ Access Code: 264-912-101  Audio PIN will be displayed upon joining the web sessi
 
 ### Homework
 * update BhML 'Core' -> Sylvain
+* generate BhML schema -> Sylvain
 * update instances : Sylvain, Eric, Rainer, ?Jean-François?
 * start populating ER draft -> Sylvain, Eric, all
 
