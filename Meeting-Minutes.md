@@ -33,6 +33,9 @@ Access Code: 264-912-101  Audio PIN will be displayed upon joining the web sessi
 ## July 22nd 13:00-14:30 (Paris time zone) Telco 25 /!\ it's a Monday /!\
 ### Main discussion topics:
 * applying BhML linear referencing pattern (=‘Core’) to well-known use case/standards -> BoreholeML take2
+* GitHub Issue 46 ‘BoreholeCRS’ -> not discussed
+* ER -> not discussed
+
 ### Main conclusions
 * BhML ‘Core’ applied to BoreholeML -> slight adjustments but fits perfectly well
 * Updates to the model
