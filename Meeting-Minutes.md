@@ -3,31 +3,27 @@ G.doc will be used as a live stream to ease note taking during webconf [using th
 
 Main conclusions will be summarized in this wiki
 
-## August 1st 13:00-14:30 (Paris time zone) Telco 27 /!\ it's a Thursday /!\ 
+## August 20th 13:00-14:30 (Paris time zone) Telco 28 /!\ back to Tuesdays/!\ 
 ### connexion details
-https://www4.gotomeeting.com/join/466569157  
 
-Use your microphone and speakers (VoIP) - a headset is recommended. Or, call in using your telephone.
+## August 1st 13:00-14:30 (Paris time zone) Telco 27 /!\ it's a Thursday /!\ 
+### Main discussion topics:
+* BhML-core xsd discussion. Ok as is, appart from slight 'cosmetic' adjustment
+* GitHub Issue 46 ‘BoreholeCRS’ -> Agreed on. Sylvain to update the model
+* Instance examples
+  * ResqML take 1
+  * BoreholeML take 3 almost finished
+  * GWML2, GeoSciML take 3 committed according to July version of the model. 
+* ER -> Chapters 5, 6, 7 defined
 
-NZ: +64 9 282 9510  
-IT: +39 0 230 57 81 80  
-NO: +47 24 05 54 97  
-AU: +61 2 9091 7603  
-DE: +49 693 8098 999  
-AT: +43 7 2081 5337  
-SE: +46 853 527 818  
-CH: +41 315 2081 00  
-ES: +34 912 71 8488  
-FR: +33 170 950 590  
-DK: +45 43 31 47 79  
-US: +1 (571) 317-3117  
-IE: +353 15 295 146  
-NL: +31 202 251 001  
-BE: +32 28 93 7002  
-CA: +1 (647) 497-9373  
-FI: +358 923 17 0556  
-GB: +44 20 3713 5011  
-Access Code: 466-569-157  Audio PIN will be displayed upon joining the web session.  
+### Homework
+* Sylvain : update the model and generate xsd
+* Eric, Rainer, Sylvain : refine instance according to the latest model (when Sylvain is done with the previous point)
+* Jean-François : choose which instance example can be produced from RESQML
+
+### Next webconf
+* Tuesday August 20th 13:00-> 14:30 (Paris Time Zone)
+
 
 ## July 29nd 13:00-14:30 (Paris time zone) Telco 26 /!\ it's also a Monday /!\
 ### Main discussion topics:
