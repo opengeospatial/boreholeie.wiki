@@ -3,32 +3,36 @@ G.doc will be used as a live stream to ease note taking during webconf [using th
 
 Main conclusions will be summarized in this wiki
 
-## September 17th 13:00-14:30 (Paris time zone) Telco 30
+## September 24th 13:00-14:30 (Paris time zone) Telco 31
 ### connexion details
-https://www4.gotomeeting.com/join/694878749  
+https://www4.gotomeeting.com/join/439745597  
 
 Use your microphone and speakers (VoIP) - a headset is recommended. Or, call in using your telephone.
 
-NZ: +64 9 282 9510  
-IT: +39 0 230 57 81 80  
-IE: +353 15 360 756  
-NO: +47 21 93 37 37  
-AU: +61 2 9091 7603  
-DK: +45 32 72 03 69  
-AT: +43 1 2060 92964  
-CH: +41 225 4599 60  
-SE: +46 853 527 818  
-FR: +33 170 950 590  
-US: +1 (571) 317-3117  
-DE: +49 692 5736 7300  
-ES: +34 932 75 1230  
-NL: +31 207 941 375  
-BE: +32 28 93 7002  
-CA: +1 (647) 497-9373  
-FI: +358 923 17 0556  
-GB: +44 20 3713 5011  
-Access Code: 694-878-749  Audio PIN will be displayed upon joining the web session.
+NZ: +64 9 282 9510   
+AU: +61 2 8355 1038   
+IT: +39 0 230 57 81 80   
+IE: +353 15 360 756   
+NO: +47 21 93 37 37   
+DK: +45 32 72 03 69    
+AT: +43 1 2060 92964   
+CH: +41 225 4599 60   
+SE: +46 853 527 818    
+FR: +33 170 950 590   
+DE: +49 692 5736 7300   
+US: +1 (571) 317-3116   
+ES: +34 932 75 1230   
+NL: +31 207 941 375   
+BE: +32 28 93 7002   
+CA: +1 (647) 497-9373   
+FI: +358 923 17 0556   
+GB: +44 20 3713 5011   
+Access Code: 439-745-597  Audio PIN will be displayed upon joining the web session.
 
+
+## September 17th 13:00-14:30 (Paris time zone) Telco 30
+### Main discussion topics & homework synthesis : to come
+* in the meantime please check the G.doc
 
 ## September 3rd 13:00-14:30 (Paris time zone) Telco 29
 ### Main discussion topics & homework synthesis : to come
