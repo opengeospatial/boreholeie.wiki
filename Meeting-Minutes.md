@@ -32,6 +32,8 @@ Access Code: 551-730-565  Audio PIN will be displayed upon joining the web sessi
 ## September 30 th 13:00-14:30 (Paris time zone) Telco 32  /!\ it's a Monday /!\ 
 ### Main discussion topics & homework synthesis : to come
 * in the meantime please check the G.doc
+### Homework
+* all : populate the ER G.Doc
 
 ## September 24th 13:00-14:30 (Paris time zone) Telco 31
 ### Main discussion topics & homework synthesis : to come
