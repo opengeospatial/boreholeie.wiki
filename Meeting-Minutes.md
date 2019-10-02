@@ -3,34 +3,35 @@ G.doc will be used as a live stream to ease note taking during webconf [using th
 
 Main conclusions will be summarized in this wiki
 
-## September 30 th 13:00-14:30 (Paris time zone) Telco 32  /!\ it's a Monday /!\ 
+## October 7th 13:00-14:30 (Paris time zone) Telco 33  /!\ it's also a Monday /!\ 
 ### connexion details
-https://www4.gotomeeting.com/join/144868541
+https://www4.gotomeeting.com/join/551730565
 
 Use your microphone and speakers (VoIP) - a headset is recommended. Or, call in using your telephone.
 
+ES: +34 912 71 8491  
 DE: +49 691 7489 928  
 AU: +61 2 9087 3604  
 NL: +31 202 251 017  
+FI: +358 923 17 0568  
 GB: +44 20 3713 5028  
-BE: +32 28 93 7018  
-ES: +34 932 75 2004   
 NZ: +64 9 280 6302  
-AT: +43 1 2060 92967  
 CA: +1 (647) 497-9391  
 CH: +41 435 5015 61  
 US: +1 (571) 317-3129  
-FI: +358 942 72 1060  
+AT: +43 7 2081 5427  
 FR: +33 170 950 594  
 NO: +47 21 93 37 51  
-SE: +46 853 527 827  
 IT: +39 0 247 92 13 01  
-DK: +45 32 72 03 82    
+SE: +46 853 527 836  
+DK: +45 32 72 03 82  
 IE: +353 16 572 651  
-Access Code: 144-868-541  Audio PIN will be displayed upon joining the web session.  
+BE: +32 27 00 6378  
+Access Code: 551-730-565  Audio PIN will be displayed upon joining the web session. 
 
-
-
+## September 30 th 13:00-14:30 (Paris time zone) Telco 32  /!\ it's a Monday /!\ 
+### Main discussion topics & homework synthesis : to come
+* in the meantime please check the G.doc
 
 ## September 24th 13:00-14:30 (Paris time zone) Telco 31
 ### Main discussion topics & homework synthesis : to come
