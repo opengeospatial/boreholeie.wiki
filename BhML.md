@@ -4,6 +4,6 @@ Access to XMI:
 - Unique ID field: 'BhML'
 - File: BhML.xml
 
-Schema: https://forge.brgm.fr/svnrepository/boreholeie/schemas/BhML-Core.xsd
+Schema: https://github.com/opengeospatial/boreholeie/blob/master/schemas/BhML-Core.xsd
 
 HTML documentation : https://forge.brgm.fr/svnrepository/boreholeie/documentation/index.htm
