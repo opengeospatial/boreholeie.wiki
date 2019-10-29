@@ -3,7 +3,7 @@ G.doc will be used as a live stream to ease note taking during webconf [using th
 
 Main conclusions will be summarized in this wiki
 
-## October 29th 13:00-14:30 (Paris time zone) Telco 36  /!\ it's a Tuesday/!\ 
+## October 29th 13:00-14:30 (Paris time zone) Telco 36  /!\ France moved to winter time & it's a Tuesday /!\ 
 ### connexion details
 https://www4.gotomeeting.com/join/378462213
 
