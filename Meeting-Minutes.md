@@ -3,31 +3,36 @@ G.doc will be used as a live stream to ease note taking during webconf [using th
 
 Main conclusions will be summarized in this wiki
 
-## October 29th 13:00-14:30 (Paris time zone) Telco 36  /!\ France moved to winter time & it's a Tuesday /!\ 
+## November 5th 13:00-14:30 (Paris time zone) Telco 36  /!\it's a Tuesday /!\ 
 ### connexion details
-https://www4.gotomeeting.com/join/378462213
+https://www4.gotomeeting.com/join/189629877
 
 Use your microphone and speakers (VoIP) - a headset is recommended. Or, call in using your telephone.
 
-IT: +39 0 230 57 81 80  
-IE: +353 15 360 756  
-NO: +47 24 05 54 97  
-AU: +61 2 9091 7603    
-DK: +45 32 72 03 69  
-AT: +43 7 2081 5337  
-CH: +41 225 4599 60  
-SE: +46 853 527 818  
-NZ: +64 9 913 2226  
-US: +1 (312) 757-3117   
-FR: +33 170 950 590  
-DE: +49 692 5736 7300    
-ES: +34 932 75 1230  
-NL: +31 207 941 375  
-BE: +32 28 93 7002  
-CA: +1 (647) 497-9373  
-FI: +358 923 17 0556  
-GB: +44 20 3713 5011  
-Access Code: 378-462-213  Audio PIN will be displayed upon joining the web session. 
+IE: +353 15 360 728  
+DE: +49 692 5736 7317  
+AU: +61 2 9087 3604  
+NL: +31 207 941 377  
+US: +1 (646) 749-3129  
+FI: +358 923 17 0568  
+ES: +34 932 75 2004  
+NZ: +64 9 280 6302  
+AT: +43 1 2060 92967  
+NO: +47 23 16 23 30  
+CA: +1 (647) 497-9391  
+GB: +44 330 221 0088  
+FR: +33 170 950 594  
+IT: +39 0 247 92 13 01  
+CH: +41 225 4599 78  
+SE: +46 853 527 836  
+DK: +45 32 72 03 82  
+BE: +32 27 00 6378  
+Access Code: 189-629-877  Audio PIN will be displayed upon joining the web session.
+
+
+## October 29th 13:00-14:30 (Paris time zone) Telco 36  /!\ France moved to winter time & it's a Tuesday /!\ 
+### Main discussion topics & homework synthesis : 
+* ER
 
 ## October 24th 13:00-14:30 (Paris time zone) Telco 35  /!\ it's a Thursday/!\ 
 ### Main discussion topics & homework synthesis : 
