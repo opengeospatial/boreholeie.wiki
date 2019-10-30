@@ -9,7 +9,8 @@
 [OGC Borehole IE - BhML](https://github.com/opengeospatial/boreholeie/wiki/BhML)
 
 ### Engineering Report
-[Google Doc](https://docs.google.com/document/d/13macXCfkbr2jI3AGX04cL4yg4VhMdyILPapXCebc40E/edit?usp=sharing)
+[1st uploaded version](https://github.com/opengeospatial/boreholeie/blob/master/er/19-075_BoreholeIE_Engineering_Report.docx)  
+[old work Google Doc](https://docs.google.com/document/d/13macXCfkbr2jI3AGX04cL4yg4VhMdyILPapXCebc40E/edit?usp=sharing)
 
 ### Reference Materials
 [Relevant Materials List](https://github.com/opengeospatial/boreholeie/wiki/Relevant-Materials)  
