@@ -3,32 +3,36 @@ G.doc will be used as a live stream to ease note taking during webconf [using th
 
 Main conclusions will be summarized in this wiki
 
+## November 20th 10:15-12:00 (Paris time zone) Toulouse TC BoreholeIE session
+### connection details
+1. Please join my meeting, Wed Nov 20th 4:15 AM EST.
+
+https://www4.gotomeeting.com/join/388574069
+
+2. Use your microphone and speakers (VoIP) - a headset is recommended. Or, call in using your telephone.
+
+NZ: +64 9 282 9510  
+IT: +39 0 230 57 81 80  
+NO: +47 21 93 37 37  
+AU: +61 2 9091 7603  
+DE: +49 693 8098 999  
+DK: +45 32 72 03 69  
+AT: +43 7 2081 5337  
+CH: +41 225 4599 60  
+SE: +46 853 527 818  
+FR: +33 187 210 241  
+US: +1 (571) 317-3117  
+IE: +353 15 295 146  
+ES: +34 932 75 1230  
+NL: +31 202 251 001  
+BE: +32 28 93 7002  
+CA: +1 (647) 497-9373  
+FI: +358 923 17 0556  
+GB: +44 20 3713 5011   
+
 ## November 5th 13:00-14:30 (Paris time zone) Telco 37  /!\it's a Tuesday /!\ 
-### connexion details
-https://www4.gotomeeting.com/join/189629877
-
-Use your microphone and speakers (VoIP) - a headset is recommended. Or, call in using your telephone.
-
-IE: +353 15 360 728  
-DE: +49 692 5736 7317  
-AU: +61 2 9087 3604  
-NL: +31 207 941 377  
-US: +1 (646) 749-3129  
-FI: +358 923 17 0568  
-ES: +34 932 75 2004  
-NZ: +64 9 280 6302  
-AT: +43 1 2060 92967  
-NO: +47 23 16 23 30  
-CA: +1 (647) 497-9391  
-GB: +44 330 221 0088  
-FR: +33 170 950 594  
-IT: +39 0 247 92 13 01  
-CH: +41 225 4599 78  
-SE: +46 853 527 836  
-DK: +45 32 72 03 82  
-BE: +32 27 00 6378  
-Access Code: 189-629-877  Audio PIN will be displayed upon joining the web session.
-
+### Main discussion topics & homework synthesis : 
+* ER r1 and Toulouse TC presentation preparation
 
 ## October 29th 13:00-14:30 (Paris time zone) Telco 36  /!\ France moved to winter time & it's a Tuesday /!\ 
 ### Main discussion topics & homework synthesis : 
